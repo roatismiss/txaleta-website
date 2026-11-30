@@ -100,7 +100,7 @@ This catches more visitors than any other item on this page.
 
 **Restaurants close earlier than you expect, and some close entirely on quiet days.** This island is not a dining scene, which we say plainly in our [restaurant guide](/guides/best-restaurant-in-camiguin) — **call ahead before you drive**, because twenty kilometres of unlit ring road to a closed gate is a memorable evening for the wrong reasons.
 
-**Holidays compress everything.** Holy Week and the days around Christmas and New Year are when Filipinos travel domestically; the island fills, boats and flights sell out, and ATMs run dry. The [month-by-month guide](/guides/best-time-to-visit-camiguin) marks which weeks to book early or avoid, and the [Lanzones Festival](/guides/camiguin-lanzones-festival) in the second half of October is the one week this quiet island genuinely is not quiet.
+**Holidays compress everything.** Holy Week and the days around Christmas and New Year are when Filipinos travel domestically; the island fills, boats and flights sell out, and ATMs run dry — our [Christmas in Camiguin](/guides/christmas-in-camiguin) guide plans around exactly that fortnight. The [month-by-month guide](/guides/best-time-to-visit-camiguin) marks which weeks to book early or avoid, and the [Lanzones Festival](/guides/camiguin-lanzones-festival) in the second half of October is the one week this quiet island genuinely is not quiet.
 
 ## Fees, tickets and how the small payments work
 

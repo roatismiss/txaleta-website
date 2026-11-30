@@ -277,6 +277,64 @@ standing note on this engagement.
   cleanup pass. That pass should eventually point the older per-article FAQs back to this hub rather
   than restating them.
 
+### November 2026 — a fourth pair, for Christmas
+
+Requested on 30 Nov 2026 to bring **November to eight English articles** (two a week). Library:
+**43 English guides.** Both are dated 30 Nov 2026 and are time-critical: search demand for both
+peaks in the three weeks before Christmas, so they should go live and be submitted to Search
+Console the day they ship. They mirror the existing pair `best-time-to-visit-camiguin` /
+`best-time-to-visit-the-philippines`: one island page, one country page, cross-linked.
+
+- **`christmas-in-camiguin`** — "Christmas in Camiguin" / "Camiguin in December" / "New Year in
+  Camiguin". The angle no list has: Camiguin is sold as a quiet escape, but for 22 Dec – 3 Jan it is
+  the fullest the island gets, because its own families come home. Recommends 15–22 December as
+  the sweet spot (Simbang Gabi from the 16th, rooms still findable). The concept explained to the
+  bottom is the 2026 holiday arithmetic: Christmas Eve on a Thursday plus Rizal Day on a Wednesday
+  gives an eleven-day break, which is why that window sells out. The signature fact is ours: the
+  sun rises at about 05:50 at azimuth ~114° through the whole novena, so a dawn mass in Mambajao
+  ending by 05:30 still leaves time for the sunrise from the cliff (computed from the `site.ts`
+  pin). The honest section talks guests *out of* the glamping tent for a December week — consistent
+  with `glamping-in-camiguin`.
+- **`christmas-in-the-philippines`** — "Christmas in the Philippines" / "where to spend Christmas in
+  the Philippines" / "Noche Buena" / "Simbang Gabi". The Filipino-Spanish angle is the E-E-A-T
+  hook: Noche Buena, Misa de Gallo and aguinaldo are Spanish words for Filipino things, and that
+  is the kitchen's own heritage. Carries the 2026–27 dates table, a where-to-spend table built on
+  the same amihan logic as the season pillar, and the December storm record (Sendong 2011, Pablo
+  2012, Odette 2021).
+
+**§6 compliance.** `best-time-to-visit-the-philippines` declares "Philippines in December" as a
+keyword and has the FAQ "Is December a good time to visit the Philippines?", so the new country
+page targets neither; it links to the pillar for weather instead. The Camiguin page does not
+restate "Does Camiguin get typhoons?", "Which month is Camiguin busiest?" or "When should I book
+to get a room?" — it links to the season guide for them. All 24 new FAQ questions were checked
+against the library for verbatim duplicates. Inbound links added from `best-time-to-visit-camiguin`,
+`best-time-to-visit-the-philippines`, `camiguin-travel-tips`, `philippines-trip-cost` and
+`where-to-stay-in-camiguin` (body text only, so no `FAQPage` schema changed).
+
+**Sources for the hard facts:** holiday status from Proclamation No. 1006 (s. 2025) — 24 Dec 2026
+was added as a special non-working day; 25 Dec, 30 Dec and 1 Jan are regular holidays; 8 and 31
+Dec special. The 2025 Camiguin programme (provincial tree lit 28 Nov 2025 at the Ugmad Site,
+*Sidlak sa Pasko* display to 31 Dec) is from PIA; Catarman's *Pasko sa Catarman* village from the
+LGU's own site. Giant Lantern Festival 2025 = 13 Dec, Robinsons Starmills (SunStar). The 2026
+Camiguin programme was **not** published when written, and both articles say so.
+
+**Still needs the client:**
+
+1. **What the resort does on 24 and 31 December** — a Noche Buena or Media Noche dinner, set menu,
+   or nothing. The Camiguin article only tells guests to ask; if there is a dinner, it should say
+   so and the country article's "book the hotel's Christmas Eve dinner" advice can point to it.
+2. **Restaurant hours on 24, 25 and 31 December and 1 January.**
+3. **Holiday booking conditions** — minimum stay or peak rates over Christmas–New Year. The country
+   article warns readers that many resorts have them.
+4. **The nearest parish and its 2026 Simbang Gabi times**, so the front desk can answer the
+   question the article tells guests to ask.
+5. **Availability for 22 Dec – 3 Jan.** The article tells late bookers to check before buying
+   flights; if the resort is already full, the front desk should be ready to suggest 15–22 Dec.
+
+**Inconsistency found while writing:** `glamping-in-camiguin` says the heavier rain runs "roughly
+June to November", with an amihan spell December–February; the season pillar says November–January
+is wettest. The new articles follow the pillar. The glamping sentence should be aligned.
+
 ---
 
 ## 5. Internal linking — the rule set

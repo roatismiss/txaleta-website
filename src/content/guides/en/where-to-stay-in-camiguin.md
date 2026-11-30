@@ -160,7 +160,7 @@ Camiguin is not an expensive island, and the spread is wide. As a rough guide to
 | Boutique / premium | ₱5,000 – ₱12,000+ | Sea views, design, breakfast, real service |
 | Glamping / unusual stays | Varies widely | A proper bed somewhere you'd never otherwise sleep |
 
-Prices climb in the four windows that sell out every year: **Holy Week**, the **Filipino summer** from late March to May, **Lanzones Festival week** in October, and **Christmas to New Year**. Our [best time to visit Camiguin](/guides/best-time-to-visit-camiguin) guide covers exactly when those fall and how far ahead to book.
+Prices climb in the four windows that sell out every year: **Holy Week**, the **Filipino summer** from late March to May, **Lanzones Festival week** in October, and **[Christmas to New Year](/guides/christmas-in-camiguin)**. Our [best time to visit Camiguin](/guides/best-time-to-visit-camiguin) guide covers exactly when those fall and how far ahead to book.
 
 A full worked budget for the whole trip — flights, boats, entrance fees and all — is in [how much a Camiguin trip costs](/guides/camiguin-travel-cost).
 

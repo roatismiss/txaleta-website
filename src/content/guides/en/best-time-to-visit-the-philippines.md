@@ -108,7 +108,7 @@ Practical rules we give guests:
 
 Weather is only half of "best time". The other half is who else is coming.
 
-**Mid-December to early January** — the highest domestic and international peak of the year. Filipino families travel, overseas workers come home, and rates rise everywhere. Book months out or avoid it.
+**Mid-December to early January** — the highest domestic and international peak of the year. Filipino families travel, overseas workers come home, and rates rise everywhere. Book months out or avoid it — and if you are coming anyway, our guide to [Christmas in the Philippines](/guides/christmas-in-the-philippines) has the 2026 holiday dates, what closes and where the weather holds.
 
 **Holy Week** (March or April) — the single biggest domestic travel week. Beaches fill, ferries sell out, prices spike. Wonderful to witness, expensive to be caught inside unprepared.
 
