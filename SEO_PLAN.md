@@ -335,6 +335,86 @@ Camiguin programme was **not** published when written, and both articles say so.
 June to November", with an amihan spell December–February; the season pillar says November–January
 is wettest. The new articles follow the pillar. The glamping sentence should be aligned.
 
+### December 2026 — the first pair: New Year's Eve, and the Spanish half of the kitchen
+
+Requested on 1 Dec 2026; both dated that day. Library: **45 English guides.**
+
+- **`new-years-eve-in-the-philippines`** — "New Year's Eve in the Philippines" / "Media Noche" /
+  "Filipino New Year traditions" / "where to spend New Year in the Philippines". Hook: a private
+  night held in public — every family at its own gate, the whole country at the same minute. The
+  concept explained to the bottom is the twelve: Spain's *doce uvas* plus the Chinese-Filipino
+  belief in round things, which is how twelve grapes became twelve round fruits. Hard facts: DOH
+  firework injuries **720** from 21 Dec 2025 to 5 Jan 2026 (down ~14% from 834), more than half
+  aged 19 or under; EO 28 (2017); Davao's ban. Manila venues are given **as the 2025 countdown**
+  (Ayala Avenue, BGC, Eastwood, Okada, Quezon Memorial Circle and Nova Park, Bridgetowne, MOA) —
+  the 2026 line-up was not out yet, and the article says so. A first-sunrise section speaks to
+  the JA/KO audience (5:55 am, az ~113° from the cliff on 1 Jan).
+- **`spanish-influence-on-filipino-food`** — "Spanish influence on Filipino food" / "Filipino
+  dishes with Spanish names" / "is adobo Spanish". The thesis is Doreen Fernandez's: Spanish food
+  arrived as the cooking of the colonial elite, so it became *fiesta* food — which is why the
+  Noche Buena table is the most Spanish meal of the year. An 18-row table of Spanish names and
+  what they became (adobo, callos, morcon, menudo, turon/turrón…), a menu-reading glossary, and
+  the honest section (most of it would not be recognised in Madrid; the egg-white church mortar
+  story is probably a myth). Our own menu items are named only where `menu.ts` and `site.ts`
+  carry them; lengua, morcon and embutido are stated as *not* on the everyday menu.
+
+**§6 compliance.** The new NYE page takes the New Year keyword and questions away from
+`christmas-in-the-philippines`: its keyword "New Year in the Philippines" is removed, its H2
+"New Year's Eve: Media Noche…" is demoted to a one-paragraph teaser + link, its "What is open on
+Christmas Day and New Year's Day" H2 becomes Christmas-only, and its two New Year FAQs ("How do
+Filipinos celebrate New Year's Eve?", "Is New Year's Eve safe in the Philippines?") are replaced
+by "What is a parol?" and "Do Filipinos give gifts at Christmas?" — both answered in its body.
+Fence regenerated. `christmas-in-camiguin` keeps "New Year in Camiguin" (island-level, same
+pattern as the two best-time pages). The food page avoids every paella question
+`best-paella-in-camiguin` owns and the "Is there Spanish food in Camiguin?" FAQ of
+`best-restaurant-in-camiguin`. Inbound links added from `christmas-in-camiguin`,
+`christmas-in-the-philippines` and `what-to-eat-in-camiguin`.
+
+**Still needs the client:** whether the resort runs a **New Year's Eve dinner** (set menu,
+compulsory or not) and whether the restaurant is open on 1 January. The NYE page says many
+resorts make the dinner compulsory; ours should say what we do.
+
+### December 2026 — the second pair: the volcanoes, and the festival year
+
+Requested on 7 Dec 2026; both dated that day. Library: **47 English guides.**
+
+- **`camiguin-volcanoes`** — "Camiguin volcanoes" / "how many volcanoes in Camiguin" / "is
+  Hibok-Hibok active" / "Hibok-Hibok eruption 1951". The entity hub the "seven volcanoes" line on
+  eight of our pages never explained. Hook: published the week of the **75th anniversary of
+  4 December 1951** (PHIVOLCS unveiled a marker at Mambajao Municipal Hall on 22 Jul 2026). The
+  concept explained to the bottom is the count: **1 active (PHIVOLCS), 4 stratovolcanoes (GVP, UP
+  Resilience Institute), 7 (tourism), 9 (regional press), 12+ named domes**. Hard facts: eruption
+  table 1827 to 1953; RA 766 of 20 Jun 1952 created COMVOL; Alert Level 0 "for several decades"
+  (Bacolcol, Jul 2026); provincial population figures ~69,000 to ~34,000, census 64,247 (1990)
+  and 74,232 (2000); the April 2026 AI-generated "eruption" debunked by Vera Files; the 2001
+  Nanang flash floods as the hazard that actually matters. The 1951 death toll is given as a range
+  with sources, not a number.
+- **`festivals-in-the-philippines`** — "festivals in the Philippines" / "Sinulog 2027" /
+  "Ati-Atihan 2027" / "Dinagyang 2027" / "Panagbenga 2027". Thesis: two kinds of festival, the
+  fiesta and the capital-F Festival, and most of the famous ones were created between 1968 and
+  1996 (Dinagyang 1968/1977, Lanzones 1979, Sinulog 1980, MassKara 1980, Kadayawan 1986,
+  Panagbenga 1996). 2027 dates: Sinulog 17 Jan (announced, "austere" for fuel costs), Ati-Atihan
+  17 Jan and Dinagyang 24 Jan (by rule), Holy Week 21 to 28 Mar, Pahiyas 15 May. Panagbenga's 2027
+  parades were **not yet announced** and the page says so. Camiguin's Panaad (22,344 pilgrims in
+  2024, PIA) gets its first mention anywhere on the site. Zamboanga's Hermosa festival is left out
+  deliberately, to stay consistent with `is-the-philippines-safe`.
+
+**§6 compliance.** Neither page's keywords collide with an existing guide. The volcano page keeps
+off every Hibok-Hibok climbing question (`hibok-hibok-hike` owns height, permit, difficulty and
+safety-to-climb), off "What caused the Sunken Cemetery?" (its 1871 section is a short teaser,
+H2 phrased around Mt. Vulcan rather than the cemetery) and off Mambajao's 1951 town story, which it
+links. The festival page avoids the Lanzones Festival's own questions and leaves Christmas and New
+Year to their guides. Inbound links added from `hibok-hibok-hike`, `mambajao-camiguin`,
+`sunken-cemetery-camiguin`, `things-to-do-in-camiguin` (volcanoes) and from
+`camiguin-lanzones-festival`, `best-time-to-visit-the-philippines`, `christmas-in-the-philippines`,
+`best-time-to-visit-camiguin` (festivals).
+
+**Two corrections made on the way.** `mambajao-camiguin` said Camiguin's population is "smaller
+than it was in living memory"; the 2024 census (94,892) says otherwise, so the sentence now says
+the island took until the 1990s to recover. `hibok-hibok-hike` called Hibok-Hibok "the youngest"
+of the volcanoes (body and FAQ, fence included); Mt. Vulcan, born 1871, is younger, so it now
+reads "the only active volcano on Camiguin".
+
 ---
 
 ## 5. Internal linking — the rule set

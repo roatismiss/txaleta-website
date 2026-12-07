@@ -146,7 +146,7 @@ Camiguin doesn't have a European-style high season with a doubled tariff. What i
 
 **The four windows that sell out:**
 
-1. **Holy Week** — late March or early April, depending on the year.
+1. **Holy Week** — late March or early April, depending on the year (21 to 28 March in 2027), when pilgrims fill the island for the [Panaad walk](/guides/festivals-in-the-philippines).
 2. **Filipino summer**, roughly late March through May.
 3. **Lanzones Festival week**, second half of October.
 4. **Christmas to New Year**, roughly 22 December to 3 January.

@@ -55,7 +55,7 @@ There's also a middle path most people don't know about, and we cover it at the 
 
 ## What you're actually climbing
 
-Hibok-Hibok is the youngest and most active of Camiguin's volcanoes, and the reason the island is called the **Island Born of Fire**. Its most destructive modern eruption came in the early 1950s and reshaped both the island and its population. It has been quiet since, and is monitored — but "active" is not a marketing word here, it's a classification.
+Hibok-Hibok is the only active volcano on Camiguin, and the reason the island is called the **Island Born of Fire**. Its most destructive modern eruption came in the early 1950s and reshaped both the island and its population. It has been quiet since, and is monitored — but "active" is not a marketing word here, it's a classification. Our [guide to Camiguin's volcanoes](/guides/camiguin-volcanoes) has the full eruption record.
 
 The mountain sits inside the **Mounts Timpoong–Hibok-Hibok Natural Monument**, a roughly 2,228-hectare protected forest that was declared an ASEAN Heritage Park in 2015. That protected status is why the permit and the accredited guide exist, and why the fees you pay go somewhere useful. The same forest holds the island's three [endemic bird species](/guides/birdwatching-camiguin-hibok-hibok) — you'll hear them on the way up.
 
@@ -135,7 +135,7 @@ Reported figures are around ₱1,200 for the guiding fee per group of up to thre
 Most parties take about 5½ to 6½ hours round trip, longer in poor conditions or with a slower group. Plan for a pre-dawn start, a mid-morning summit and an early-afternoon return — and expect to be tired for the rest of the day.
 
 ### How high is Mt. Hibok-Hibok?
-About 1,332 metres. It is the youngest and most active of Camiguin's volcanoes, last erupting destructively in the early 1950s, and sits within the Mounts Timpoong–Hibok-Hibok Natural Monument, an ASEAN Heritage Park.
+About 1,332 metres. It is the only active volcano on Camiguin, last erupting destructively in the early 1950s, and sits within the Mounts Timpoong–Hibok-Hibok Natural Monument, an ASEAN Heritage Park.
 
 ### What is the best time of year to climb Hibok-Hibok?
 February to May, the driest months, when the trail is least slippery and the summit is most likely to be clear. Whatever the month, start before first light — the summit clouds over as the day warms, and a late start is the most common reason climbers get no view.
@@ -253,7 +253,7 @@ Come for the views. Stay for the feeling. Welcome home.
           "name": "How high is Mt. Hibok-Hibok?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "About 1,332 metres. It is the youngest and most active of Camiguin's volcanoes, last erupting destructively in the early 1950s, and sits within the Mounts Timpoong-Hibok-Hibok Natural Monument, an ASEAN Heritage Park."
+            "text": "About 1,332 metres. It is the only active volcano on Camiguin, last erupting destructively in the early 1950s, and sits within the Mounts Timpoong-Hibok-Hibok Natural Monument, an ASEAN Heritage Park."
           }
         },
         {

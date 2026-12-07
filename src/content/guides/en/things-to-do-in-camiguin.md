@@ -120,6 +120,8 @@ Camiguin's ring-road beaches are dark volcanic sand, and we say that plainly bec
 
 ## The volcanic island
 
+Camiguin is built from four overlapping volcanoes, and only one of them, Hibok-Hibok, is still active. Our [guide to Camiguin's volcanoes](/guides/camiguin-volcanoes) explains which is which and what each has done; these are the places you meet them.
+
 ### 9. Climb Mt. Hibok-Hibok
 
 The island's serious hike, and a real one: Hibok-Hibok is an **active volcano**, the trail is steep and rope-assisted in places, and a registered guide and permit are required. The reward is a crater lake and a view across the Bohol Sea to Bohol itself.

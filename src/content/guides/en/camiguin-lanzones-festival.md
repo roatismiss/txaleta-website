@@ -46,7 +46,7 @@ If you have never held one, this is the part every other guide skips.
 
 They grow across Southeast Asia. They grow *best*, Filipinos will tell you without hesitation, on Camiguin. The reason is under your feet: this is a volcanic island, and volcanic ash makes soil that fruit trees love. Camiguin lanzones are smaller, sweeter and less sour than the mainland kind, and they command a premium in markets across the Philippines. An island of about 64 kilometres of ring road exports a reputation far larger than itself, built on a fruit.
 
-Harvest lands in October. So does the festival. That is the entire logic of it — this is a **harvest thanksgiving**, not a tourism invention, even though tourism is what put it on the calendar in 1979.
+Harvest lands in October. So does the festival. That is the entire logic of it — this is a **harvest thanksgiving**, not a tourism invention, even though tourism is what put it on the calendar in 1979. That makes it part of the same wave as Sinulog and MassKara, both first held in 1980, which our [Philippine festivals calendar](/guides/festivals-in-the-philippines) puts in context.
 
 ### The story islanders tell about the pinch mark
 

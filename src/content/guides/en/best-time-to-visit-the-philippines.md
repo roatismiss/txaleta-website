@@ -102,7 +102,7 @@ Practical rules we give guests:
 
 **Budget:** June to early November, excluding festival weeks. Rooms, flights and tours all soften, and the landscape is at its greenest.
 
-**Festivals:** January for Sinulog and Ati-Atihan, October for the harvest festivals in the south — including the [Lanzones Festival](/guides/camiguin-lanzones-festival) here in Camiguin, which is the one week our quiet island is not quiet.
+**Festivals:** January for Sinulog and Ati-Atihan, October for the harvest festivals in the south — including the [Lanzones Festival](/guides/camiguin-lanzones-festival) here in Camiguin, which is the one week our quiet island is not quiet. The whole year, with the 2027 dates, is in our [festivals in the Philippines](/guides/festivals-in-the-philippines) calendar.
 
 ## The crowd and price calendar
 

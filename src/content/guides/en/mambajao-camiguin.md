@@ -133,7 +133,7 @@ Which part of that coast suits you, and which type of property, is a longer conv
 
 You cannot understand Mambajao without the volcano behind it.
 
-**Mt. Hibok-Hibok erupted in 1951**, and it is the defining event in Camiguin's modern history. A pyroclastic flow came down the northern flank — the side the town is on — and several hundred people died. The eruption triggered an evacuation and then an exodus: a substantial share of the island's population left for mainland Mindanao and beyond, and many never came back. **Camiguin is one of the few places in the Philippines whose population is smaller than it was in living memory**, and the reason is the mountain.
+**Mt. Hibok-Hibok erupted in 1951**, and it is the defining event in Camiguin's modern history. A pyroclastic flow came down the northern flank — the side the town is on — and several hundred people died. The eruption triggered an evacuation and then an exodus: a substantial share of the island's population left for mainland Mindanao and beyond, and many never came back. **Camiguin took half a century to get its people back**: it was the 1990s before the island counted as many people as it had before the eruption, and the reason is the mountain. The eruption itself, and the national volcano agency it led to, are in our [guide to Camiguin's volcanoes](/guides/camiguin-volcanoes).
 
 What that left behind is the island you visit. **A thinly populated, agricultural, unhurried province** where land did not get built on because there were fewer people to build. The quiet that visitors notice and struggle to name has a cause, and it is not a tourism-board decision.
 

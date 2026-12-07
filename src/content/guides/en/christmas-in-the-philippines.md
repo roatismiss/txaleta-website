@@ -9,7 +9,6 @@ keywords:
   - "where to spend Christmas in the Philippines"
   - "Simbang Gabi"
   - "Noche Buena"
-  - "New Year in the Philippines"
   - "Philippines Christmas holidays 2026"
   - "Filipino Christmas food"
   - "travelling in the Philippines at Christmas"
@@ -50,7 +49,7 @@ The season has three parts, and only one of them is a travel problem.
 
 **Mid-December to early January: the homecoming.** This is the part that matters. The thirteenth-month pay, which employers must pay by 24 December, lands in everyone's account, and the country goes shopping. Filipinos working in Manila go home to the provinces; Filipinos working abroad fly home with balikbayan boxes. The traffic in Metro Manila in the weeks before Christmas is the worst of the year, then the city goes strangely quiet on the 24th and 25th, because half of it has left. Provincial airports, ports and resorts are full in exactly the same days.
 
-**January: the long tail.** Three Kings on the first Sunday of January, the Feast of the Black Nazarene in Manila on 9 January, and the feasts of the Santo Niño on the third Sunday — Sinulog in Cebu, Ati-Atihan in Kalibo — which are among the biggest festivals of the Philippine year. The Christmas lights are often still up for them.
+**January: the long tail.** Three Kings on the first Sunday of January, the Feast of the Black Nazarene in Manila on 9 January, and the feasts of the Santo Niño on the third Sunday — Sinulog in Cebu, Ati-Atihan in Kalibo — which are among the biggest festivals of the Philippine year. The Christmas lights are often still up for them, and our [2027 festival calendar](/guides/festivals-in-the-philippines) has the rest of the year.
 
 ## When are the Christmas holidays in the Philippines in 2026?
 
@@ -105,7 +104,7 @@ What is on it varies by region and by budget, but these turn up almost everywher
 | **Bibingka and puto bumbong** | Carried home from the Simbang Gabi stalls |
 | **Tsokolate** | Hot chocolate made from tablea, for after |
 
-You will notice how much of that table is Spanish, or came by way of Spain: the ham, the cheese, the flan, the custom of a feast after a midnight mass. It is the clearest place in the country to see the two cultures sitting down together, and it is the tradition our own kitchen comes from.
+You will notice how much of that table is Spanish, or came by way of Spain: the ham, the cheese, the flan, the custom of a feast after a midnight mass. It is the clearest place in the country to see the two cultures sitting down together, and it is the tradition our own kitchen comes from — we have traced it dish by dish in our guide to the [Spanish influence on Filipino food](/guides/spanish-influence-on-filipino-food).
 
 **As a visitor, you are unlikely to sit at a Noche Buena table unless you are invited** — and if you are invited, go. Bring something: fruit, a cake, a box of pastries, a queso de bola. Expect to be fed far more than you can eat, and to be asked whether you have eaten yet by everybody who passes you. Otherwise, most hotels and resorts lay on a Christmas Eve dinner, often as a set menu, and it is worth booking it when you book the room, because the ordinary restaurants thin out fast on the evening of the 24th.
 
@@ -124,13 +123,9 @@ A few words that will make you friends:
 - **Manigong Bagong Taon** — Happy New Year, in Filipino.
 - **Ninong and ninang** — godfather and godmother. On Christmas Day, children visit their godparents, take their hand and touch it to their forehead in the gesture called *mano*, and receive their *aguinaldo*, usually crisp new banknotes.
 
-## New Year's Eve: Media Noche, round fruit and a great deal of noise
+## And then New Year's Eve
 
-**Media Noche** is the second midnight feast of the season, and the loud one. On the table: **twelve round fruits**, one for each prosperous month. On the family: **polka dots**, for the same reason, and coins in the pockets, shaken at midnight. The children **jump** at the stroke of twelve so that they grow taller. Doors and windows are opened to let the luck in, and everybody makes as much noise as possible to drive the bad luck out — horns, pots and pans, car horns and, above all, fireworks.
-
-That last part is the honest warning of the season. **Every New Year, hundreds of firework-related injuries are recorded across the country**, many of them children. National rules restrict the use of firecrackers and steer towns towards community fireworks displays, but enforcement varies a great deal from place to place. Our advice is short: buy nothing, watch a hotel's or a town's organised display from a sensible distance, keep children and pets indoors around midnight, and expect the air in the big cities to be smoky on the morning of the 1st.
-
-For a New Year's Eve with a party, Manila's business districts and the big malls put on major fireworks displays, and Boracay and Siargao do beach parties. For a quiet one, a provincial town gives you a family table and somebody else's fireworks over the rooftops.
+A week after Noche Buena comes **Media Noche**, the New Year's Eve feast — twelve round fruits, polka dots, children jumping at midnight and the loudest hour of the Filipino year. It has its own customs, its own safety warnings about fireworks and its own answer to where to spend it, so it has its own guide: [New Year's Eve in the Philippines](/guides/new-years-eve-in-the-philippines).
 
 ## Where to spend Christmas in the Philippines
 
@@ -167,11 +162,11 @@ The practical rules, from people who watch the holiday rush arrive at a small is
 
 **And take storms seriously, even in December.** The typhoon season is winding down by then, but it has not ended. Tropical Storm Sendong brought deadly floods to Cagayan de Oro and Iligan on 16–17 December 2011; Typhoon Pablo struck eastern Mindanao in early December 2012; Typhoon Odette crossed Siargao, Bohol and Cebu on 16 December 2021. A December storm is a travel-disruption problem first — cancelled flights, suspended ferries, days indoors — but it is the reason to buy travel insurance and to book what you can on flexible terms. Our [guide to safety in the Philippines](/guides/is-the-philippines-safe) puts that risk in proportion.
 
-## What is open on Christmas Day and New Year's Day
+## What is open on Christmas Day
 
 - **24 December:** shops and malls open, but many close early in the evening for Noche Buena. Restaurants thin out from late afternoon, and public transport winds down.
 - **25 December:** the quietest day of the year. The big city malls usually open, often on shorter hours; many small businesses stay closed. Hotels and resorts run as usual. Ride-hailing usually works in the big cities, with fewer cars on the road.
-- **30 December and 1 January:** both are holidays — banks and government offices are closed, and 1 January is slow everywhere.
+- **30 December and 1 January:** both are holidays and banks and government offices are closed. What the New Year days are like is in our [New Year's Eve guide](/guides/new-years-eve-in-the-philippines).
 - **The paperwork:** if you are on a long stay and need a visa extension, do it before the holidays begin. Government offices, the immigration offices among them, close on the holidays.
 
 ## The honest part
@@ -207,11 +202,11 @@ Yes, it is the most expensive fortnight of the year. Domestic flights, ferries a
 ### Are shops and restaurants open on Christmas Day in the Philippines?
 Some are. Hotels and resorts run normally, and the big malls in the cities usually open, often on shorter hours. Many small businesses and local restaurants close, and much of the country spends the day at home. Christmas Eve is the trickier evening: restaurants thin out from late afternoon, so book dinner where you are staying.
 
-### How do Filipinos celebrate New Year's Eve?
-With Media Noche, a family feast at midnight. Tables carry twelve round fruits for a prosperous year, people wear polka dots and keep coins in their pockets, children jump at midnight to grow taller, and everyone makes as much noise as possible, with horns, pots and fireworks, to drive away bad luck.
+### What is a parol?
+The parol is the Filipino Christmas star, a lantern traditionally made of bamboo and coloured paper that stands for the star over Bethlehem. Families hang one in a window or over the gate from as early as September. The giant electric versions, several metres across, are made in San Fernando, Pampanga, and judged each December at the Giant Lantern Festival.
 
-### Is New Year's Eve safe in the Philippines?
-For a sensible visitor, yes, but take the fireworks seriously. Hundreds of firework-related injuries are recorded around the country each New Year. Do not buy any, watch an organised display from a distance, keep children and pets indoors around midnight, and expect smoky air in the big cities on the morning of 1 January.
+### Do Filipinos give gifts at Christmas?
+Yes, and in more ways than one. Offices and families draw names for monito-monita, the Filipino Secret Santa, and on Christmas Day children visit their godparents, take their hand to their forehead in the gesture called mano, and receive their aguinaldo, usually crisp new banknotes. Carollers at the gate are given a few coins.
 
 ### Can there be typhoons at Christmas in the Philippines?
 Yes. The typhoon season is winding down by December but has not finished, and several damaging storms have struck in December, including Sendong in 2011 and Odette in 2021. The realistic risk for a visitor is disruption — cancelled flights and suspended ferries — so buy travel insurance and keep a buffer day before international flights.
@@ -244,7 +239,7 @@ Our kitchen is Filipino-Spanish every day of the year — the turon in the photo
       "dateModified": "2026-11-30",
       "inLanguage": "en",
       "image": "https://www.txaletadecamiguin.com/images/dining/leche_flan_dessert.webp",
-      "keywords": "Christmas in the Philippines, Philippines Christmas traditions, where to spend Christmas in the Philippines, Simbang Gabi, Noche Buena, New Year in the Philippines, Philippines Christmas holidays 2026, Filipino Christmas food, travelling in the Philippines at Christmas, is Christmas a good time to visit the Philippines",
+      "keywords": "Christmas in the Philippines, Philippines Christmas traditions, where to spend Christmas in the Philippines, Simbang Gabi, Noche Buena, Philippines Christmas holidays 2026, Filipino Christmas food, travelling in the Philippines at Christmas, is Christmas a good time to visit the Philippines",
       "articleSection": "Travel Guides",
       "author": {
         "@type": "Organization",
@@ -354,18 +349,18 @@ Our kitchen is Filipino-Spanish every day of the year — the turon in the photo
         },
         {
           "@type": "Question",
-          "name": "How do Filipinos celebrate New Year's Eve?",
+          "name": "What is a parol?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "With Media Noche, a family feast at midnight. Tables carry twelve round fruits for a prosperous year, people wear polka dots and keep coins in their pockets, children jump at midnight to grow taller, and everyone makes as much noise as possible, with horns, pots and fireworks, to drive away bad luck."
+            "text": "The parol is the Filipino Christmas star, a lantern traditionally made of bamboo and coloured paper that stands for the star over Bethlehem. Families hang one in a window or over the gate from as early as September. The giant electric versions, several metres across, are made in San Fernando, Pampanga, and judged each December at the Giant Lantern Festival."
           }
         },
         {
           "@type": "Question",
-          "name": "Is New Year's Eve safe in the Philippines?",
+          "name": "Do Filipinos give gifts at Christmas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For a sensible visitor, yes, but take the fireworks seriously. Hundreds of firework-related injuries are recorded around the country each New Year. Do not buy any, watch an organised display from a distance, keep children and pets indoors around midnight, and expect smoky air in the big cities on the morning of 1 January."
+            "text": "Yes, and in more ways than one. Offices and families draw names for monito-monita, the Filipino Secret Santa, and on Christmas Day children visit their godparents, take their hand to their forehead in the gesture called mano, and receive their aguinaldo, usually crisp new banknotes. Carollers at the gate are given a few coins."
           }
         },
         {

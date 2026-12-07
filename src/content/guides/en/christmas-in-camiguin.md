@@ -130,7 +130,7 @@ If you are spending Christmas with us, ask the front desk before you arrive what
 
 **Media Noche** is the season's second midnight feast, and the louder one. Twelve round fruits on the table for twelve prosperous months, polka dots worn for the same reason, coins in pockets, children jumping at the stroke of midnight to grow taller — and noise, because noise drives off bad luck. The barangays let off fireworks and firecrackers at midnight, and the island's dogs have opinions about it until about one in the morning.
 
-There is no countdown party on Camiguin — no beach club, no stage, no headline DJ. If that is what New Year means to you, our [Camiguin vs Siargao comparison](/guides/camiguin-vs-siargao) says plainly where to go instead. New Year here is a family table and a sky full of somebody else's fireworks.
+There is no countdown party on Camiguin — no beach club, no stage, no headline DJ. If that is what New Year means to you, our [Camiguin vs Siargao comparison](/guides/camiguin-vs-siargao) says plainly where to go instead, and our guide to [New Year's Eve in the Philippines](/guides/new-years-eve-in-the-philippines) covers the countdowns elsewhere — and the fireworks safety that applies everywhere. New Year here is a family table and a sky full of somebody else's fireworks.
 
 What this island can offer is the morning after. **On 1 January the sun rises at about 5:55 am**, almost exactly where it rose on Christmas morning, and from an east-facing cliff it rises in front of you, over the sea. Not every January morning is clear — this is the wet season, and some sunrises are a brightening behind cloud — but the first sunrise of the year over open water is the best single argument for spending New Year on this side of the island.
 

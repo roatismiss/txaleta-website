@@ -49,6 +49,8 @@ The people who survived moved. The town relocated. And what was left behind stay
 
 That cross is what you photograph. What's beneath it is a nineteenth-century town's burial ground, now grown over with coral.
 
+Mt. Vulcan itself, the dome that grew out of the ground that year, and where it sits among the island's other volcanoes, is in our [guide to Camiguin's volcanoes](/guides/camiguin-volcanoes).
+
 ## What's actually down there
 
 This is where the site becomes genuinely extraordinary rather than merely scenic.
