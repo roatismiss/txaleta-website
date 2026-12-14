@@ -78,7 +78,7 @@ We are a competing island and we will say it plainly: **White Beach is four kilo
 
 Palawan collects the superlatives, and the beaches that deserve them are usually not the ones in the brochure.
 
-**Nacpan** is a four-kilometre crescent of golden sand about forty-five minutes north of El Nido town, and it is the best mainland beach we know of in the Philippines — long enough that you can walk away from everyone, soft enough to sleep on, with a slope that actually lets you swim. It has been "discovered" for years now and still has a fraction of Boracay's density per metre of sand.
+**Nacpan** is a four-kilometre crescent of golden sand about forty-five minutes north of El Nido town, and it is the best mainland beach we know of in the Philippines — long enough that you can walk away from everyone, soft enough to sleep on, with a slope that actually lets you swim. It has been "discovered" for years now and still has a fraction of Boracay's density per metre of sand. You can also sleep on it: Nacpan is one of the ten places in our comparison of [glamping in the Philippines](/guides/glamping-in-the-philippines).
 
 **El Nido town's own beach is not the attraction** — the bay is a working harbour, which surprises first-timers who booked on the strength of a karst photograph. The attractions are the island-hopping tours, which are beach-adjacent rather than beach holidays: lagoons, snorkel stops, a packed lunch on a strip of sand with thirty other boats. Lovely, and not the same product.
 

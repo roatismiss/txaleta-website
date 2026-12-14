@@ -456,6 +456,37 @@ A leftover "sunset side" in the restaurant guide's table was corrected to "sunri
    award page deliberately does not say.
 3. **Cafe Mamba's hours on 24, 25 and 31 December**, still open from the Christmas pair.
 
+### December 2026 — the glamping list
+
+Requested on 14 Dec 2026, after the awards pair. Library: **50 English guides**; December carries seven.
+
+- **`glamping-in-the-philippines`** — "best glamping in the Philippines" / "glamping Philippines" /
+  "top 10 glamping resorts in the Philippines". Chosen over "best resorts in the Philippines": on
+  Google Trends (worldwide, 12 months, read 14 Dec 2026) "glamping philippines" averaged 17 against
+  26 for "best resorts in the philippines", and the resort query is held by international chains.
+  The lists we could read that rank for it date from 2020 and 2023, plus one from October 2026 with
+  no per-site detail. Ours puts cooling, bathroom and dinner side by side in one table, which none of those three do.
+
+**The rule this page lives by.** We are on the list and we wrote it, so the first line says so, the
+order is geographic and not a ranking, every entry has a catch (ours has four), and the page says we
+have not stayed in the other nine. Keep all four if it is ever edited. Never turn it into "#1".
+
+**Facts worth keeping current** (all read 14 Dec 2026): Booking.com shows Txaleta at 9.3 from 80
+reviews and lists it under "Most booked glamping sites in the Philippines this month". The score is
+for the whole resort, not the domes. Refresh the scores and the Sumilon restaurant note (due to end
+before 15 Feb 2027) at the next quarterly pass.
+
+**§6 compliance.** `glamping-in-camiguin` gives up "glamping Philippines", "dome tent Philippines" and
+"unusual places to stay in the Philippines", and links up to the new page. `camiguin-honeymoon` said
+the *sunset* comes into the dome; the cliff faces east, so it now says sunrise.
+
+**Getting onto other people's lists** is the faster half of this goal. Two realistic targets:
+bestphilippinestravelguide.com (updated Oct 2026, has a contact page) and jonesaroundtheworld.com
+(2023, contact page). No outreach has been sent.
+
+**Still needs the client:** which year is right. The logo says "Desde 2023" and the Booking.com listing is named
+"Txaleta de Camiguin desde 2024". The article says "only a few years old" until this is settled.
+
 ---
 
 ## 5. Internal linking — the rule set

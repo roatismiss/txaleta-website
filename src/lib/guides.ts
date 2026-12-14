@@ -84,6 +84,7 @@ const ORDER = [
   "best-clifftop-resort-in-camiguin",
   "award-winning-resort-in-camiguin",
   "glamping-in-camiguin",
+  "glamping-in-the-philippines",
   "things-to-do-in-camiguin",
   "white-island-camiguin",
   "mantigue-island-camiguin",

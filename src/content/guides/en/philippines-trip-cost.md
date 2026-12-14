@@ -88,6 +88,8 @@ Nightly, double room.
 
 Two questions worth asking before you compare prices anywhere: **is breakfast included**, and **is the airport or port transfer included or extra.** On small islands the second one matters more than it sounds, because there is often no ride-hailing and the negotiation happens when you are tired.
 
+Tents and domes have a price ladder of their own, roughly ₱2,000 to ₱8,000 or more a night. We set it out in [the best glamping in the Philippines](/guides/glamping-in-the-philippines), along with what each step buys you.
+
 Rates rise sharply at [Christmas and New Year](/guides/christmas-in-the-philippines), during Holy Week, and around local festival weeks — the timing of which we map out in [the best time to visit the Philippines](/guides/best-time-to-visit-the-philippines).
 
 ## Food

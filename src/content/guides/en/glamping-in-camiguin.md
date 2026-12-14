@@ -7,9 +7,6 @@ keywords:
   - "glamping in Camiguin"
   - "Camiguin glamping"
   - "unique places to stay in Camiguin"
-  - "unusual places to stay in the Philippines"
-  - "glamping Philippines"
-  - "dome tent Philippines"
   - "luxury camping Camiguin"
   - "sleeping on a cliff Philippines"
   - "Camiguin homestay"
@@ -17,7 +14,7 @@ keywords:
   - "Camiguin dome tent"
   - "best unique accommodation Mindanao"
 date: 2026-11-02
-updated: 2026-11-11
+updated: 2026-12-14
 author: "Txaleta de Camiguin"
 image: "/images/rooms/glamping/glamping_private_terrace.webp"
 imageAlt: "A glamping dome tent with a private deck at the edge of a Camiguin cliff, above the Bohol Sea"
@@ -72,7 +69,7 @@ Camiguin is a small island — 238 square kilometres, around ninety thousand peo
 
 Glamping needs something that stretch mostly does not have: **a piece of ground with a view worth sleeping outdoors for, far enough from a road to be quiet, and flat enough to put a platform on.** On a volcanic island, that combination is rare. The cliffs are where it exists, and the cliffs are scarce — we go into why, and how to judge one, in our [guide to Camiguin's clifftop resorts](/guides/best-clifftop-resort-in-camiguin).
 
-The practical consequence for you is that **"glamping in Camiguin" is a very short list**, which is lovely for us and worth being suspicious about. A short list is not the same as a good product. Hence the tests above, and the honest section below.
+The practical consequence for you is that **"glamping in Camiguin" is a very short list**, which is lovely for us and worth being suspicious about. A short list is not the same as a good product. Hence the tests above, and the honest section below. If you are still choosing between islands, we have put our domes next to nine others, from Tanay to El Nido, in a comparison of [the best glamping in the Philippines](/guides/glamping-in-the-philippines).
 
 ## The six unusual places to sleep on Camiguin
 
@@ -253,10 +250,10 @@ Bring repellent. Welcome home.
       "description": "Glamping in Camiguin, and the island's other unusual stays — what a night under canvas on a cliff is actually like, the heat, the rain, who should not book it, and the five other places you can sleep here that are not hotels.",
       "url": "https://www.txaletadecamiguin.com/guides/glamping-in-camiguin",
       "datePublished": "2026-11-02",
-      "dateModified": "2026-11-02",
+      "dateModified": "2026-12-14",
       "inLanguage": "en",
       "image": "https://www.txaletadecamiguin.com/images/rooms/glamping/glamping_private_terrace.webp",
-      "keywords": "glamping in Camiguin, Camiguin glamping, unique places to stay in Camiguin, unusual places to stay in the Philippines, glamping Philippines, dome tent Philippines, luxury camping Camiguin, sleeping on a cliff Philippines, Camiguin homestay, Camiguin farmstay, Camiguin dome tent, best unique accommodation Mindanao",
+      "keywords": "glamping in Camiguin, Camiguin glamping, unique places to stay in Camiguin, luxury camping Camiguin, sleeping on a cliff Philippines, Camiguin homestay, Camiguin farmstay, Camiguin dome tent, best unique accommodation Mindanao",
       "articleSection": "Travel Guides",
       "author": { "@type": "Organization", "name": "Txaleta de Camiguin", "url": "https://www.txaletadecamiguin.com" },
       "publisher": {

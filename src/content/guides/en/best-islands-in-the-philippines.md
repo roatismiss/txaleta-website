@@ -136,7 +136,7 @@ Txaleta de Camiguin is a family-owned boutique resort — twenty-four rooms — 
 
 A few ways to come home to Camiguin:
 
-- **[Ocean View Glamping](/accommodation#ocean-view-glamping)** — a proper bed under canvas at the cliff's very edge, with a private deck above the Bohol Sea. This is glamping with the sea at eye level. [Reserve it here.](/book?room=ocean-view-glamping)
+- **[Ocean View Glamping](/accommodation#ocean-view-glamping)** — a proper bed under canvas at the cliff's very edge, with a private deck above the Bohol Sea. This is glamping with the sea at eye level, and you can see how it compares with [nine other glamping sites in the Philippines](/guides/glamping-in-the-philippines). [Reserve it here.](/book?room=ocean-view-glamping)
 - **[Premier Seaview Suite](/accommodation#premier-seaview-suite)** — a king bed, floor-to-ceiling glass, a private terrace, and White Island sitting right out there on the water.
 - **[Deluxe Garden Room](/accommodation#deluxe-garden-room)** — a double bed wrapped in tropical garden, cooler and greener, for travellers who want the trees over the tide.
 

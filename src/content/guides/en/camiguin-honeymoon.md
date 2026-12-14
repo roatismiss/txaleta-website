@@ -68,7 +68,7 @@ We're on the clifftop end. Our full area-by-area breakdown, including the parts 
 | If you want… | The room | Why |
 |---|---|---|
 | The sea at eye level | **Premier Seaview Room** | Floor-to-ceiling glass, private terrace, White Island on the horizon |
-| Something you'll tell people about | **Glamping Dome Tent** | A proper bed under canvas at the cliff's edge, en-suite rain shower, private deck above the water — the sunset comes *into* the tent |
+| Something you'll tell people about | **Glamping Dome Tent** | A proper bed under canvas at the cliff's edge, en-suite rain shower, private deck above the water — the sunrise comes *into* the tent. See [how it compares with other glamping in the Philippines](/guides/glamping-in-the-philippines) |
 | The view, at a friendlier rate | **Balcony Seaview Room** | Your own balcony over the Bohol Sea |
 
 Live rates and availability are on our [booking page](/book).
