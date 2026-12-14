@@ -8,6 +8,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { dining, restaurant, site } from "@/lib/site";
 import { diningContent } from "@/locales/content/dining";
+import { RestaurantAward } from "@/components/sections/awards";
 import { GuideLinks } from "@/components/sections/guide-links";
 import { localePath } from "@/lib/i18n";
 
@@ -303,6 +304,9 @@ export default async function DiningPage({ params }: PageProps<"/[lang]">) {
           </Reveal>
         </div>
       </section>
+
+      {/* ── First Place, Noche Buena sa Camiguin 2026 ── */}
+      <RestaurantAward lang={lang} />
 
       {/* ── Into the food guides (SEO_PLAN §5 rule 6) ── */}
       <GuideLinks

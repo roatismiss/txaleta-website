@@ -14,6 +14,7 @@
 // ============================================================================
 
 import { site, entity, dining, restaurant, type Room } from "@/lib/site";
+import { awardTexts } from "@/lib/awards";
 import { press } from "@/lib/press";
 import { menuPages, SERVICE_NOTE } from "@/lib/menu";
 import { localePath, localeTags, type Locale } from "@/lib/i18n";
@@ -98,6 +99,8 @@ export function organizationNode() {
     // mention in a destination feature is shown on the page but not claimed
     // here, because `subjectOf` asserts the work is ABOUT us.
     subjectOf: pressAboutUs(),
+    // Only what the plaque says, and only the resort's own (lib/awards.ts).
+    award: awardTexts("resort"),
   });
 }
 
@@ -298,6 +301,7 @@ export function diningGraph(locale: Locale, page: PageChrome) {
       // support — this is the half we can assert ourselves.
       containedInPlace: { "@id": schemaId.org },
       hasMenu: { "@id": schemaId.menu },
+      award: awardTexts("restaurant"),
       sameAs: [site.social.facebook, site.social.instagram].filter(Boolean),
     }),
   ]);

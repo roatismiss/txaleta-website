@@ -207,6 +207,8 @@ We're not going to pretend to be a neutral referee, so here is our position plai
 
 What that looks like in practice: an **infinity pool that opens at sunrise** and appears to spill straight into the Bohol Sea; rooms with the water at eye level; **[cliff-edge glamping](/guides/glamping-in-camiguin)** — a proper bed under canvas on a private deck above the sea; breakfast served beside the water; a Filipino-Spanish kitchen that welcomes walk-ins as well as guests; and hosts who will arrange your banca, your trek, your massage and your airport pickup before you've unpacked.
 
+In December 2026 the Municipality of Mambajao named us **Best Mabuhay Accommodation** at its annual excellence awards. It is a local award with an unfamiliar name, so we have explained [what it means and how far to trust it](/guides/award-winning-resort-in-camiguin).
+
 **We're a good fit if** you're a couple slowing down, a family that wants a table to gather around, a honeymooner, or a traveller who thinks *where you wake up* is a real part of the trip.
 
 **We're the wrong fit if** you want nightlife, a beach bar strip, a big-resort activity programme, or the cheapest bed on the island. Those exist here, they're good, and we'll happily point you at them.

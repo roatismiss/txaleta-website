@@ -415,6 +415,47 @@ the island took until the 1990s to recover. `hibok-hibok-hike` called Hibok-Hibo
 of the volcanoes (body and FAQ, fence included); Mt. Vulcan, born 1871, is younger, so it now
 reads "the only active volcano on Camiguin".
 
+### December 2026 — the third pair: two awards, two different winners
+
+Requested on 14 Dec 2026; both dated that day. Library: **49 English guides.** December now carries
+six. The two awards are separate and must stay separate in every piece of copy:
+
+| | Winner | Award | Given by | Date |
+|---|---|---|---|---|
+| 1 | **Txaleta de Camiguin** (the resort) | Best Mabuhay Accommodation, Garbo sa Mambajao Excellence Award | Municipality of Mambajao | 12 Dec 2026 |
+| 2 | **Cafe Mamba** (the restaurant) | First Place, Noche Buena sa Camiguin | Province of Camiguin | 4 Dec 2026 |
+
+- **`award-winning-resort-in-camiguin`** — "award-winning resort in Camiguin" / "what is Mabuhay
+  Accommodation" / "Garbo sa Mambajao". Instead of a press release, it explains the category, which
+  nobody else does: the Department of Tourism's five lodging types and the fact that only three of
+  them can carry stars (MC 2018-03, read at the Supreme Court E-Library). Then it puts six
+  questions to our own award in public and fails two.
+- **`noche-buena-menu`** — "Noche Buena menu" / "Noche Buena menu ideas" / "Noche Buena budget
+  2026". **Time-critical: the demand ends on 24 December.** The concept explained to the bottom is
+  the clock: which dishes survive the wait until midnight and why (collagen versus lean muscle).
+  Price facts from GMA (DTI's 2025 sample basket, ₱526) and Context.ph (the 2026 guide).
+
+**On the site.** `src/lib/awards.ts` is the single source. It feeds an "Awards" section on the
+homepage (between the reviews and the press), a Cafe Mamba block on `/dining`, the schema.org
+`award` property (the resort's on `Resort`, the restaurant's on `Restaurant`) and `/llms.txt`.
+Localized in all six languages; award names stay as printed. Photos are in `public/images/awards/`,
+with GPS and camera metadata removed.
+
+**§6 compliance.** `christmas-in-the-philippines` gives up the keywords "Noche Buena" and "Filipino
+Christmas food" and links to the menu page; it keeps the "What is Noche Buena?" FAQ. The award page
+does not target "best resort in Camiguin", which `where-to-stay-in-camiguin` declares. All 20 FAQ
+questions were checked for verbatim duplicates. `christmas-in-camiguin` now carries the 2026 theme
+and competition date, and `best-restaurant-in-camiguin` carries the first place (both `updated`).
+A leftover "sunset side" in the restaurant guide's table was corrected to "sunrise side".
+
+**Still needs the client:**
+
+1. **The competition menu.** The three dishes were read off the card in the photograph (the third,
+   patatas bravas, is partly hidden by a light). A second card on the table was not legible.
+2. **Which Department of Tourism category the resort is accredited under**, and until when. The
+   award page deliberately does not say.
+3. **Cafe Mamba's hours on 24, 25 and 31 December**, still open from the Christmas pair.
+
 ---
 
 ## 5. Internal linking — the rule set

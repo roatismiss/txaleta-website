@@ -15,6 +15,7 @@ keywords:
   - "Camiguin weather at Christmas"
   - "where to spend Christmas in Camiguin"
 date: 2026-11-30
+updated: 2026-12-14
 author: "Txaleta de Camiguin"
 image: "/images/resort/terrace_sunset_chairs.webp"
 imageAlt: "Two chairs at the terrace rail of Txaleta de Camiguin as the sun clears the sea at dawn, a string of lights hung along the railing"
@@ -111,7 +112,7 @@ Then comes the part almost no guide mentions. **The sun comes up at about ten to
 
 The provincial government runs the island's official Christmas programme and announces it each year, usually in November. **In 2025 it opened the season on 28 November by lighting the provincial Christmas tree at the Ugmad Site**, with a Noche Buena cooking contest among the barangay youth councils, and kept its *Sidlak sa Pasko* Christmas display open to visitors until 31 December, with smaller events — a trivia night, a coffee-making contest, a live nativity — through the month. **Catarman**, on the west coast, runs its own *Pasko sa Catarman* Christmas village and night market.
 
-We had not seen the 2026 programme confirmed when we wrote this, so check the Provincial Government of Camiguin's and the provincial tourism office's announcements before you plan an evening around a particular event. And treat the dawn masses — which happen every year without anybody needing to announce them — as the island's real Christmas programme.
+**In 2026 the theme is *Together in the Joy of Christmas*, and the Noche Buena competition, *Noche Buena sa Camiguin*, was held on 4 December** at the Ugmad Activity Center in Balbagon. Our restaurant entered it and won first place; [what we cooked, and how to cook it at home](/guides/noche-buena-menu), is its own guide. We have not seen a full calendar for the rest of the month, so check the Provincial Government of Camiguin's and the provincial tourism office's announcements before you plan an evening around a particular event. And treat the dawn masses — which happen every year without anybody needing to announce them — as the island's real Christmas programme.
 
 ## Noche Buena and Christmas Day on the island
 

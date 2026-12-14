@@ -29,9 +29,9 @@ type Entry = {
 //
 // /guides is absent on purpose: it is derived from the newest article below.
 const CONTENT_UPDATED: Record<string, string> = {
-  "/": "2026-07-30",
+  "/": "2026-12-14",
   "/accommodation": "2026-07-30",
-  "/dining": "2026-07-18",
+  "/dining": "2026-12-14",
   "/dining/menu": "2026-07-30",
   "/experiences": "2026-07-18",
   "/about": "2026-07-18",

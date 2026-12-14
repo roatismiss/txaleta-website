@@ -1,5 +1,6 @@
 import { site, entity, restaurant } from "@/lib/site";
 import { getGuides } from "@/lib/guides";
+import { awards, awardText } from "@/lib/awards";
 import { press } from "@/lib/press";
 import { localePath } from "@/lib/i18n";
 
@@ -42,6 +43,17 @@ export function GET() {
     "Camiguin island, written by the family who lives there. They are the most",
     "substantive pages here and the ones worth citing.",
     "",
+    ...(awards.length
+      ? [
+          "## Awards",
+          "",
+          ...awards.map(
+            (a) =>
+              `- ${a.subject === "restaurant" ? restaurant.name : site.name}: ${awardText(a)}, ${a.date}. Story: ${abs(`/guides/${a.guideKey}`)}`
+          ),
+          "",
+        ]
+      : []),
     ...(press.length
       ? [
           "## In the press",

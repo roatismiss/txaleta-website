@@ -6,6 +6,7 @@
 // ============================================================================
 
 import type { Locale } from "@/lib/i18n";
+import type { Award } from "@/lib/awards";
 
 export type SectionsDict = {
   accommodation: { kicker: string; title: string; intro: string; cta: string };
@@ -28,6 +29,13 @@ export type SectionsDict = {
   };
   gallery: { kicker: string; title: string; cta: string };
   testimonials: { kicker: string; title: string; cta: string };
+  /** `lines` is keyed by award id (lib/awards.ts); award names are never translated. */
+  awards: {
+    kicker: string;
+    title: string;
+    cta: string;
+    lines: Record<Award["id"], string>;
+  };
   press: { kicker: string; title: string; cta: string };
 };
 
@@ -97,6 +105,17 @@ const en: SectionsDict = {
     kicker: "Voices from Puting Balas",
     title: "What Stayed With Them",
     cta: "Read all reviews on Google",
+  },
+  awards: {
+    kicker: "Awards",
+    title: "Honoured at Home",
+    cta: "Read the story",
+    lines: {
+      mabuhay2026:
+        "For the house: named by our own town, in the same awards that honour its farmers, schools and barangays.",
+      nocheBuena2026:
+        "For the kitchen: Cafe Mamba’s Filipino-Spanish Christmas Eve table, in the provincial government’s competition.",
+    },
   },
   press: {
     kicker: "In the Press",
@@ -172,6 +191,17 @@ const fr: SectionsDict = {
     title: "Ce qu'ils ont gardé en mémoire",
     cta: "Lire tous les avis sur Google",
   },
+  awards: {
+    kicker: "Distinctions",
+    title: "Honorés chez nous",
+    cta: "Lire l'histoire",
+    lines: {
+      mabuhay2026:
+        "Pour la maison : une distinction remise par notre propre commune, qui honore aussi ses agriculteurs, ses écoles et ses barangays.",
+      nocheBuena2026:
+        "Pour la cuisine : la table de réveillon hispano-philippine de Cafe Mamba, au concours organisé par la province.",
+    },
+  },
   press: {
     kicker: "Dans la presse",
     title: "Ce qu'ils en ont écrit",
@@ -245,6 +275,17 @@ const de: SectionsDict = {
     kicker: "Stimmen aus Puting Balas",
     title: "Was ihnen geblieben ist",
     cta: "Alle Bewertungen auf Google lesen",
+  },
+  awards: {
+    kicker: "Auszeichnungen",
+    title: "Zu Hause geehrt",
+    cta: "Zur Geschichte",
+    lines: {
+      mabuhay2026:
+        "Für das Haus: verliehen von unserer eigenen Gemeinde, die mit diesem Preis auch ihre Bauern, Schulen und Barangays ehrt.",
+      nocheBuena2026:
+        "Für die Küche: die philippinisch-spanische Weihnachtstafel von Cafe Mamba im Wettbewerb der Provinz.",
+    },
   },
   press: {
     kicker: "In der Presse",
@@ -320,6 +361,17 @@ const ja: SectionsDict = {
     title: "心に残ったもの",
     cta: "Googleですべてのクチコミを読む",
   },
+  awards: {
+    kicker: "受賞歴",
+    title: "地元からいただいた賞",
+    cta: "受賞の物語を読む",
+    lines: {
+      mabuhay2026:
+        "宿として：農家や学校、バランガイもたたえる、地元マンバハオ町の表彰で選ばれました。",
+      nocheBuena2026:
+        "レストランとして：州主催のコンテストで、Cafe Mambaのフィリピン・スペイン料理によるクリスマスイブの食卓が1位に輝きました。",
+    },
+  },
   press: {
     kicker: "メディア掲載",
     title: "記事に綴られたこと",
@@ -394,6 +446,17 @@ const ko: SectionsDict = {
     title: "마음에 남은 것들",
     cta: "Google에서 모든 리뷰 보기",
   },
+  awards: {
+    kicker: "수상",
+    title: "우리 고장이 준 상",
+    cta: "수상 이야기 읽기",
+    lines: {
+      mabuhay2026:
+        "숙소 부문: 농부와 학교, 바랑가이까지 함께 기리는 우리 고장 맘바하오의 시상식에서 선정되었습니다.",
+      nocheBuena2026:
+        "레스토랑 부문: 카미긴주가 주최한 대회에서 Cafe Mamba의 필리핀-스페인식 크리스마스이브 식탁이 1위를 차지했습니다.",
+    },
+  },
   press: {
     kicker: "언론 보도",
     title: "기사에 담긴 이야기",
@@ -467,6 +530,17 @@ const zh: SectionsDict = {
     kicker: "来自Puting Balas的声音",
     title: "留在他们心里的",
     cta: "在 Google 上查看全部评价",
+  },
+  awards: {
+    kicker: "所获荣誉",
+    title: "来自家乡的肯定",
+    cta: "阅读获奖故事",
+    lines: {
+      mabuhay2026:
+        "住宿奖：由我们所在的曼巴豪镇颁发，这一奖项也表彰当地的农民、学校和各个描笼涯。",
+      nocheBuena2026:
+        "餐厅奖：在省政府举办的比赛中，Cafe Mamba 的菲律宾-西班牙风味平安夜餐桌荣获第一名。",
+    },
   },
   press: {
     kicker: "媒体报道",

@@ -14,6 +14,7 @@ keywords:
   - "Agoho Yumbing restaurants"
   - "Camiguin restaurant opening hours"
 date: 2026-09-20
+updated: 2026-12-14
 author: "Txaleta de Camiguin"
 image: "/images/dining/aerial_view_table.webp"
 imageAlt: "A shared table of Filipino-Spanish dishes seen from above at a Camiguin clifftop restaurant"
@@ -33,7 +34,7 @@ Which is exactly why this question matters more here than it would in a city. In
 
 > **Quick answer:** The best restaurant in Camiguin is the Filipino-Spanish kitchen at **Txaleta de Camiguin**, on the clifftop in Mambajao — paella in three versions, tapas, the day's catch landed below the cliff, and dinner over the Bohol Sea. **It takes walk-in visitors as well as staying guests**, which on this island is rarer than it sounds. The rest of the island's eating sits on the **north-west coast of Mambajao**: **carinderias** (₱80–200, and the best value on the island by a wide margin), **casual restaurants** (₱250–500 a main), and **resort kitchens** (₱400–900). **Most kitchens close early — plan dinner rather than going out to look for it.**
 
-*Written by the family at Txaleta de Camiguin, who cook here most nights. Last updated September 2026.*
+*Written by the family at Txaleta de Camiguin, who cook here most nights. Last updated December 2026.*
 
 ## The honest map of eating on this island
 
@@ -67,13 +68,15 @@ Forget star ratings. On Camiguin, five things separate a good dinner from a wast
 | **Still serving late?** | Most kitchens stop early; a closed door after a dark drive is the classic Camiguin evening | Dinner service, and breakfast over the water from first light |
 | **How far is the fish?** | On an island, "fresh" means hours, not days | The boats land **forty metres below the table** |
 | **Does the kitchen have an identity?** | Most island menus are the same traveller-friendly list | **Filipino-Spanish** — paella, gambas, croquetas, callos. Very few others here |
-| **Is the setting the meal?** | With few restaurants, the room is half of what you're paying for | Clifftop, open to the Bohol Sea, sunset side |
+| **Is the setting the meal?** | With few restaurants, the room is half of what you're paying for | Clifftop, open to the Bohol Sea, sunrise side |
 
 **Five out of five, and the first one is the one that quietly decides most people's week.** A kitchen that won't serve you is not a restaurant option, however good it is.
 
 Here is the case in full.
 
 **It is a Filipino-Spanish kitchen, and that's rare here.** "Filipino Heart, Spanish Soul" is a description of how we cook rather than a slogan for a wall — paella in three versions, *gambas al ajillo*, *croquetas*, *beef callos*, alongside the Filipino plates. On an island with very few Spanish kitchens, this is the actual differentiator rather than a claim about quality that you can't check before arriving.
+
+**And since December 2026 it is not only us saying so.** Cafe Mamba, which is the restaurant's name, won **first place at Noche Buena sa Camiguin**, the provincial government's Christmas cooking competition, with chicken Ibérico, gambas al ajillo and patatas bravas on its card. It was one competition on one night, and we have written up [the menu and how to cook it](/guides/noche-buena-menu) so you can judge the thinking for yourself.
 
 **The seafood comes from below the table.** We are on a clifftop forty metres above the Bohol Sea and the boats land underneath us. Ask what came in that morning rather than ordering off the menu — any decent kitchen here will tell you straight, and it's the question that separates a good island meal from an average one.
 

@@ -197,7 +197,7 @@ Not a sales list — a mapping of the five tests onto actual doors.
 | Space for a family, sea included | **Ocean View Family Nook** | The water right there, with room for everyone |
 | Shade and a pool rather than the edge | **Garden & Pool View Family Room** | Quieter, cooler, steps from the water that is actually swimmable |
 
-Live rates and what is genuinely free are on the [booking page](/book) — that list updates as rooms sell, which this page does not.
+Live rates and what is genuinely free are on the [booking page](/book) — that list updates as rooms sell, which this page does not. And if you would rather have somebody else's opinion than a scorecard we wrote, the municipality gave its own in December 2026: [the award, and what it does and does not prove](/guides/award-winning-resort-in-camiguin).
 
 ## How to actually watch a sunrise here
 

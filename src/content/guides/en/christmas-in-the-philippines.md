@@ -8,9 +8,7 @@ keywords:
   - "Philippines Christmas traditions"
   - "where to spend Christmas in the Philippines"
   - "Simbang Gabi"
-  - "Noche Buena"
   - "Philippines Christmas holidays 2026"
-  - "Filipino Christmas food"
   - "travelling in the Philippines at Christmas"
   - "is Christmas a good time to visit the Philippines"
 date: 2026-11-30
@@ -105,6 +103,8 @@ What is on it varies by region and by budget, but these turn up almost everywher
 | **Tsokolate** | Hot chocolate made from tablea, for after |
 
 You will notice how much of that table is Spanish, or came by way of Spain: the ham, the cheese, the flan, the custom of a feast after a midnight mass. It is the clearest place in the country to see the two cultures sitting down together, and it is the tradition our own kitchen comes from — we have traced it dish by dish in our guide to the [Spanish influence on Filipino food](/guides/spanish-influence-on-filipino-food).
+
+If you are the one cooking, our kitchen won first place at Camiguin's provincial Noche Buena competition this December and has written down how it plans the night: a [Noche Buena menu organised by the clock](/guides/noche-buena-menu), with a timetable for the 24th.
 
 **As a visitor, you are unlikely to sit at a Noche Buena table unless you are invited** — and if you are invited, go. Bring something: fruit, a cake, a box of pastries, a queso de bola. Expect to be fed far more than you can eat, and to be asked whether you have eaten yet by everybody who passes you. Otherwise, most hotels and resorts lay on a Christmas Eve dinner, often as a set menu, and it is worth booking it when you book the room, because the ordinary restaurants thin out fast on the evening of the 24th.
 
@@ -239,7 +239,7 @@ Our kitchen is Filipino-Spanish every day of the year — the turon in the photo
       "dateModified": "2026-11-30",
       "inLanguage": "en",
       "image": "https://www.txaletadecamiguin.com/images/dining/leche_flan_dessert.webp",
-      "keywords": "Christmas in the Philippines, Philippines Christmas traditions, where to spend Christmas in the Philippines, Simbang Gabi, Noche Buena, Philippines Christmas holidays 2026, Filipino Christmas food, travelling in the Philippines at Christmas, is Christmas a good time to visit the Philippines",
+      "keywords": "Christmas in the Philippines, Philippines Christmas traditions, where to spend Christmas in the Philippines, Simbang Gabi, Philippines Christmas holidays 2026, travelling in the Philippines at Christmas, is Christmas a good time to visit the Philippines",
       "articleSection": "Travel Guides",
       "author": {
         "@type": "Organization",
