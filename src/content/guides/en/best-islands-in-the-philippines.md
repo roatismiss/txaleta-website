@@ -13,6 +13,7 @@ keywords:
   - quietest island in the Philippines
   - least touristy island Philippines
 date: 2026-06-22
+updated: 2026-12-15
 author: "Txaleta de Camiguin"
 image: "/images/guides/best-islands-philippines-white-island-sandbar.png"
 imageAlt: "The White Island sandbar off Camiguin — one of the best islands in the Philippines — with the volcanic skyline behind"
@@ -111,6 +112,8 @@ One caveat that applies to every row below: **which of these is enjoyable depend
 
 One number tells the whole story. Island-hopping in Romblon runs about ₱2,500 for a boat of six. The equivalent in El Nido, Palawan, runs ₱10,000 to ₱12,000. You are not paying for a better sea in El Nido. You are paying for fame.
 
+Planning a trip for two? Our guide to [romantic getaways in the Philippines](/guides/romantic-getaways-in-the-philippines) sets the famous islands beside the quiet ones, with the February weather for each.
+
 ## What it costs to explore Camiguin
 
 We keep prices transparent so you can plan before you arrive. These are the real rates our hosts arrange — and there's a full worked budget, including flights, rooms and every entrance fee, in [how much a Camiguin trip costs](/guides/camiguin-travel-cost):
@@ -197,7 +200,7 @@ Come for the views. Stay for the feeling. Welcome home.
       "description": "Looking for the best islands in the Philippines? Skip the Boracay crowds. Discover why Camiguin tops our shortlist of underrated islands — volcanoes, the White Island sandbar, springs & where to stay.",
       "url": "https://www.txaletadecamiguin.com/guides/best-islands-in-the-philippines",
       "datePublished": "2026-06-22",
-      "dateModified": "2026-06-22",
+      "dateModified": "2026-12-15",
       "inLanguage": "en",
       "image": "https://www.txaletadecamiguin.com/images/guides/best-islands-philippines-white-island-sandbar.png",
       "keywords": "best islands in the Philippines, underrated islands in the Philippines, is Camiguin worth visiting, most underrated island in the Philippines, Camiguin hidden gem, Camiguin vs Siquijor",

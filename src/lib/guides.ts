@@ -78,6 +78,7 @@ const ORDER = [
   "camiguin-vs-bohol",
   "camiguin-vs-boracay",
   "camiguin-honeymoon",
+  "romantic-getaways-in-the-philippines",
   "camiguin-with-kids",
   "camiguin-digital-nomads",
   "where-to-stay-in-camiguin",

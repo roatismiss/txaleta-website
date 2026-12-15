@@ -16,6 +16,7 @@ keywords:
   - "Holy Week Philippines 2027"
   - "what is a fiesta in the Philippines"
 date: 2026-12-07
+updated: 2026-12-15
 author: "Txaleta de Camiguin"
 image: "/images/dining/aerial_view_table.webp"
 imageAlt: "A shared table seen from above at Txaleta: blue-rimmed plates of noodles, spring rolls and fried dishes set around a single red hibiscus flower"
@@ -114,7 +115,7 @@ January belongs to the **Santo Niño**, the Child Jesus, and three cities in the
 
 ## What happens in February and March?
 
-**Panagbenga** takes over Baguio for the whole of February. The name is a Kankanaey word for a season of blooming, and the festival was created in the mid-1990s as part of the city's recovery after the earthquake of 16 July 1990. The two big days are the grand street-dance parade and the grand float parade, on consecutive days: 28 February and 1 March in 2026, 22 and 23 February in 2025. The 2027 dates had not been announced when we wrote this. It is the one big festival where you need a jacket, because Baguio sits at about 1,500 metres. Expect traffic on the mountain roads that becomes part of the story.
+**Panagbenga** takes over Baguio for the whole of February. The name is a Kankanaey word for a season of blooming, and the festival was created in the mid-1990s as part of the city's recovery after the earthquake of 16 July 1990. The two big days are the grand street-dance parade and the grand float parade, on consecutive days: 28 February and 1 March in 2026, 22 and 23 February in 2025. The 2027 dates had not been announced when we wrote this. It is the one big festival where you need a jacket, because Baguio sits at about 1,500 metres. Expect traffic on the mountain roads that becomes part of the story. If you are going for Valentine's Day, we compare Baguio with nine other places for couples in [romantic getaways in the Philippines](/guides/romantic-getaways-in-the-philippines).
 
 **Kaamulan**, in Malaybalay in the Bukidnon highlands, runs from the second half of February to 10 March, the province's founding anniversary. It is a gathering of the indigenous peoples of Bukidnon rather than a Catholic feast, and it is a few hours by road from Cagayan de Oro, our gateway; our [Camiguin from Cagayan de Oro](/guides/camiguin-from-cagayan-de-oro) guide covers that city.
 
@@ -253,7 +254,7 @@ Our kitchen is Filipino-Spanish every day of the year, which means a little of t
       "description": "Festivals in the Philippines month by month for 2027: the Sinulog, Ati-Atihan and Dinagyang dates, Holy Week, Panagbenga, MassKara and how to pick one.",
       "url": "https://www.txaletadecamiguin.com/guides/festivals-in-the-philippines",
       "datePublished": "2026-12-07",
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-15",
       "inLanguage": "en",
       "image": "https://www.txaletadecamiguin.com/images/dining/aerial_view_table.webp",
       "keywords": "festivals in the Philippines, Philippine festivals calendar 2027, Sinulog 2027, Ati-Atihan 2027, Dinagyang 2027, Panagbenga 2027, MassKara Festival, Kadayawan Festival, biggest festival in the Philippines, Holy Week Philippines 2027, what is a fiesta in the Philippines",

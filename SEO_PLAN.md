@@ -487,6 +487,40 @@ bestphilippinestravelguide.com (updated Oct 2026, has a contact page) and jonesa
 **Still needs the client:** which year is right. The logo says "Desde 2023" and the Booking.com listing is named
 "Txaleta de Camiguin desde 2024". The article says "only a few years old" until this is settled.
 
+### December 2026 — the romantic list and the homepage
+
+Requested on 15 Dec 2026. Library: **51 English guides**; December carries eight, which meets the target.
+
+- **`romantic-getaways-in-the-philippines`** — "romantic getaways in the Philippines" / "romantic
+  places in the Philippines" / "Valentine's Day Philippines 2027". Google autocomplete (15 Dec 2026)
+  offers "romantic getaways philippines", "most romantic places in philippines", "romantic resorts
+  philippines" and "places to visit in philippines for couples". Published in mid-December so it has
+  time to settle before the February peak.
+
+**Same rules as the glamping list:** ten places, roughly north to south, ours is tenth and says so in
+the first line, every entry has a catch, and the page says we have not stayed at the hotels in the
+other nine. It lists destinations, not resorts, for that reason.
+
+**Facts to re-check before February 2027:** Valentine's Day 2027 is a Sunday and not a holiday;
+Chinese New Year (6 Feb 2027) is an additional special non-working day under Proclamation No. 1427;
+EDSA (25 Feb) is a special working day; Panagbenga 2027 parade dates were not yet announced; flight
+trackers showed no direct Manila–El Nido (Lio) flights after March 2026, only Clark.
+
+**§6 compliance.** `camiguin-honeymoon` gives up "romantic islands Philippines" and "best island for
+couples Philippines". Links into the new page from `camiguin-honeymoon`, `best-islands-in-the-philippines`
+and `festivals-in-the-philippines`.
+
+**Outreach.** Drafts for bestphilippinestravelguide.com, jonesaroundtheworld.com and chillandtravel.com
+were written for the client to send. Checked 14–15 Dec 2026: Rappler (Majestic Million #5,264) blocks
+OpenAI's crawlers in robots.txt; Jones Around the World is the strongest of the blogs (#230,155); the
+others are outside the top million. Rappler's Nov 2026 piece still needs asking for a link.
+
+**Homepage (same day).** The accommodation section now shows only the three `featuredRoomOrder` rooms
+plus a "See all rooms" link (page about a fifth shorter on desktop, a quarter on mobile); the
+"Effortless by Design" section is gone; the Mabuhay plaque is a straight-on photo. Room text from
+Cloudbeds is entity-decoded. Known gap: with `bookingProvider = "cloudbeds"`, `/book` ignores
+`?room=`, so the room links on the cards and in the guides open the booking engine with no room chosen.
+
 ---
 
 ## 5. Internal linking — the rule set

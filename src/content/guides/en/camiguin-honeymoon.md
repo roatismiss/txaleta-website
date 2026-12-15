@@ -5,15 +5,14 @@ slug: camiguin-honeymoon
 primaryKeyword: "Camiguin honeymoon"
 keywords:
   - "Camiguin honeymoon"
-  - "romantic islands Philippines"
   - "honeymoon Philippines quiet island"
   - "Camiguin for couples"
-  - "best island for couples Philippines"
   - "Camiguin romantic resort"
   - "Philippines honeymoon itinerary"
   - "cliff edge glamping Philippines"
   - "Camiguin anniversary trip"
 date: 2026-08-11
+updated: 2026-12-15
 author: "Txaleta de Camiguin"
 image: "/images/rooms/glamping/glamping_sunset_view.webp"
 imageAlt: "Cliff-edge glamping above the Bohol Sea at sunrise in Camiguin — a canvas room with a private deck over the water"
@@ -50,7 +49,7 @@ It also compresses beautifully. The ring road is sixty-four kilometres — you c
 
 And it is **safe** in a way that visitors notice and struggle to name — the kind of island where people leave helmets hanging on parked scooters. That absence of low-level vigilance is a real part of relaxing.
 
-If you're weighing it against its closest rival, we make the full honest case in [Camiguin vs Siquijor](/guides/camiguin-vs-siquijor).
+If you're weighing it against its closest rival, we make the full honest case in [Camiguin vs Siquijor](/guides/camiguin-vs-siquijor). And if you are still choosing between places, our list of [ten romantic getaways in the Philippines](/guides/romantic-getaways-in-the-philippines) puts Camiguin next to the famous ones, catch by catch.
 
 ## Where to stay
 
@@ -213,10 +212,10 @@ Come for the views. Stay for the feeling. Welcome home.
       "description": "Why Camiguin suits a honeymoon better than the famous Philippine islands — where to stay, a five-day plan of sunrises and sunsets, the best months, and the honest reasons it might not be for you.",
       "url": "https://www.txaletadecamiguin.com/guides/camiguin-honeymoon",
       "datePublished": "2026-08-11",
-      "dateModified": "2026-08-11",
+      "dateModified": "2026-12-15",
       "inLanguage": "en",
       "image": "https://www.txaletadecamiguin.com/images/rooms/glamping/glamping_sunset_view.webp",
-      "keywords": "Camiguin honeymoon, romantic islands Philippines, honeymoon Philippines quiet island, Camiguin for couples, best island for couples Philippines, Camiguin romantic resort, cliff edge glamping Philippines",
+      "keywords": "Camiguin honeymoon, honeymoon Philippines quiet island, Camiguin for couples, Camiguin romantic resort, cliff edge glamping Philippines",
       "articleSection": "Travel Guides",
       "author": {
         "@type": "Organization",
