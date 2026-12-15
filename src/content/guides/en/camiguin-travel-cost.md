@@ -14,6 +14,7 @@ keywords:
   - "Camiguin scooter rental price"
   - "White Island boat fee"
 date: 2026-08-11
+updated: 2026-12-15
 author: "Txaleta de Camiguin"
 image: "/images/resort/txaleta_beach.webp"
 imageAlt: "Camiguin's volcanic shoreline at golden hour — an island where the biggest travel cost is getting there, not being there"
@@ -103,8 +104,8 @@ This is where Camiguin quietly rewards you. Every headline attraction costs less
 | Ardent Hot Springs | ~₱50 |
 | Sto. Niño Cold Spring | ~₱50 |
 | Bura Soda Water Pool | small, similar range |
-| Mantigue Island environmental fee | ~₱75 |
-| White Island environmental fee | ~₱50 – 75 |
+| Mantigue Island environmental fee | ₱75 per person |
+| White Island environmental fee | ₱75 per person |
 | Sunken Cemetery / Gui-ob Ruins | small or free to view from shore |
 | Walkway to the Old Volcano | small |
 
@@ -112,8 +113,8 @@ This is where Camiguin quietly rewards you. Every headline attraction costs less
 
 | Boat trip | Typical cost |
 |---|---|
-| [White Island](/guides/white-island-camiguin) banca, round trip | ~₱550 per boat (usually up to 4–6 people) |
-| Mantigue Island banca | typically ₱550 – 800 per boat, plus the env. fee |
+| [White Island](/guides/white-island-camiguin) banca, round trip | ₱550 per boat, fixed, for up to 4 people |
+| Mantigue Island banca | ₱750 per boat, fixed, for up to 6 people, plus the env. fee |
 | Cantaan Giant Clam Sanctuary | arranged with your boatman, small fee |
 
 **Guided Mt. Hibok-Hibok ascent** and **birdwatching inside the protected forest** both require accredited guides and permits. Reported birding fees have run around ₱1,200 per group of three plus ₱200 per person environmental fee, but those figures come from an older write-up — confirm current rates with the tourism office, and don't budget from a blog.
@@ -152,7 +153,7 @@ Excluding the flight. Assumes two people sharing a scooter and a boat.
 - Accommodation, 2 nights mid-range, shared: ₱3,500
 - Scooter, 2 days: ₱900
 - Entrance fees: ₱300
-- White Island + Mantigue boats, split: ₱700
+- White Island + Mantigue boats, split: ₱650
 - Food, restaurant level: ₱3,000
 - Transfers: ₱300
 - Buffer / extras: ₱4,300
@@ -196,10 +197,10 @@ Excluding flights, budget roughly ₱1,200–1,800 per person per day as a backp
 No — it is one of the better-value islands in the Philippines. Entrance fees to the main attractions are around ₱50–75 each, a scooter is ₱450 a day, and boat fares are charged per boat rather than per person. The flight in is usually the largest single cost of the trip.
 
 ### What are the entrance fees in Camiguin?
-Roughly ₱75 for Katibawasan Falls, ₱50 for Ardent Hot Springs, ₱50 for Sto. Niño Cold Spring, and ₱75 environmental fee for Mantigue Island. White Island charges around ₱50–75 per person plus the boat. A full day of the island's main sights costs under ₱300 per person in fees.
+Roughly ₱75 for Katibawasan Falls, ₱50 for Ardent Hot Springs, ₱50 for Sto. Niño Cold Spring, and ₱75 environmental fee for Mantigue Island. White Island charges a ₱75 environmental fee per person plus the boat. A full day of the island's main sights costs under ₱300 per person in fees.
 
 ### How much is the boat to White Island?
-Around ₱550 for the banca round trip, typically covering up to four to six people, plus an environmental fee of roughly ₱50–75 per person. Because the boat is priced per vessel, splitting it between four makes it very cheap per head.
+₱550 for the banca round trip, a fixed price per boat for up to four people, plus an environmental fee of ₱75 per person. Because the boat is priced per vessel, splitting it between four makes it very cheap per head.
 
 ### How much is the flight from Cebu to Camiguin?
 Typically ₱1,300–1,900 one way on Cebgo, dropping to around ₱1,219 on seat sales and rising past ₱3,000 at peak dates or for walk-up fares. There is roughly one flight a day on a small turboprop, so prices climb steeply as it fills — book early.
@@ -304,7 +305,7 @@ Come for the views. Stay for the feeling. Welcome home.
           "name": "What are the entrance fees in Camiguin?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Roughly ₱75 for Katibawasan Falls, ₱50 for Ardent Hot Springs, ₱50 for Sto. Niño Cold Spring, and a ₱75 environmental fee for Mantigue Island. White Island charges around ₱50 to ₱75 per person plus the boat. A full day of the island's main sights costs under ₱300 per person in fees."
+            "text": "Roughly ₱75 for Katibawasan Falls, ₱50 for Ardent Hot Springs, ₱50 for Sto. Niño Cold Spring, and a ₱75 environmental fee for Mantigue Island. White Island charges a ₱75 environmental fee per person plus the boat. A full day of the island's main sights costs under ₱300 per person in fees."
           }
         },
         {
@@ -312,7 +313,7 @@ Come for the views. Stay for the feeling. Welcome home.
           "name": "How much is the boat to White Island?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Around ₱550 for the banca round trip, typically covering up to four to six people, plus an environmental fee of roughly ₱50 to ₱75 per person. Because the boat is priced per vessel, splitting it between four makes it very cheap per head."
+            "text": "₱550 for the banca round trip, a fixed price per boat for up to four people, plus an environmental fee of ₱75 per person. Because the boat is priced per vessel, splitting it between four makes it very cheap per head."
           }
         },
         {

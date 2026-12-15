@@ -44,7 +44,7 @@ This is the single most useful line in this guide. **Camiguin runs on cash.**
 - **Expect card acceptance to be thin.** Resorts and hotels take cards. Most restaurants outside them, every carinderia, every tricycle, every entrance gate and every boatman does not.
 - **Budget the fees.** Philippine ATMs typically charge a withdrawal fee on top of whatever your own bank adds, so **fewer, larger withdrawals cost less than many small ones** — which argues again for arriving with cash in hand.
 
-**How much?** Our [full cost breakdown](/guides/camiguin-travel-cost) has the real numbers, but as a rule of thumb: all the entrance fees for a whole day of the island's greatest hits come to under ₱300 per person, a scooter is ₱450 a day, and boats are ₱550 to ₱800 per boat rather than per person. You need less than you think — you just need it in notes.
+**How much?** Our [full cost breakdown](/guides/camiguin-travel-cost) has the real numbers, but as a rule of thumb: all the entrance fees for a whole day of the island's greatest hits come to under ₱300 per person, a scooter is ₱450 a day, and boats are ₱550 to ₱750 per boat rather than per person. You need less than you think — you just need it in notes.
 
 ## SIM cards, data and the registration rule nobody mentions
 

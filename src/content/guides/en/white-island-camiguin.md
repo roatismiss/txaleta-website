@@ -14,6 +14,7 @@ keywords:
   - "Camiguin sandbar tour"
   - "Yumbing White Island jump off"
 date: 2026-08-10
+updated: 2026-12-15
 author: "Txaleta de Camiguin"
 image: "/images/experiences/boat_logo_white_island.webp"
 imageAlt: "A banca outrigger moored off White Island, the bare white sandbar off Camiguin's north coast, with the volcanic skyline behind"
@@ -27,13 +28,13 @@ What the photograph doesn't tell you is that it has no shade. None. Not a tree, 
 
 Those two facts are the whole reason this guide exists. Everything else about White Island is easy; get the timing wrong and you'll spend forty minutes squinting on a hot strip of sand wondering what the fuss is about. Get it right and it's the best morning of your trip. We watch both outcomes every week from the clifftop, and we'd rather you had the first.
 
-*Written by the family at Txaleta de Camiguin. Last updated August 2026.*
+*Written by the family at Txaleta de Camiguin. Last updated December 2026.*
 
 ## The short answer
 
 - **What it is:** an uninhabited white-sand sandbar about 1.4 km off Camiguin's north coast. No trees, no buildings, no shade, no facilities on the sandbar itself.
 - **How you get there:** a *banca* (outrigger boat) from the **White Island jump-off in Yumbing**, just outside Mambajao. **10–15 minutes** each way. You cannot walk or swim to it.
-- **What it costs:** boat rental around **₱550** for a small group (commonly quoted for up to 4–6 people, round trip), plus an **environmental fee of roughly ₱50–75 per person**. Confirm at the terminal — these move.
+- **What it costs:** boat rental **₱550** round trip, a fixed price per boat for up to 4 people, plus an **environmental fee of ₱75 per person**. Prices confirmed in December 2026.
 - **When to go:** **sunrise.** Be on the water by 5:30–6:00 am. This is not a preference, it's the difference between a great morning and a hot one.
 - **Tide matters:** the sandbar shrinks at high water and can nearly disappear at spring high tides. Time the boat to the tide table.
 - **How long:** most people stay 1–2 hours. That's about right.
@@ -70,8 +71,8 @@ The shape also changes across the year — the monsoon seasons redistribute the 
 
 | Item | Typical cost |
 |---|---|
-| Banca rental, round trip | ~₱550 for a small group (usually quoted up to 4–6 people) |
-| Environmental fee | ~₱50–75 per person |
+| Banca rental, round trip | ₱550 per boat, fixed, for up to 4 people |
+| Environmental fee | ₱75 per person |
 | Umbrella rental (if available) | small, paid on the sandbar |
 | Optional stop at the Giant Clam Sanctuary | arranged with your boatman |
 
@@ -115,7 +116,7 @@ If you want the full day on the water, **[Mantigue Island](/guides/mantigue-isla
 By *banca* — a traditional outrigger boat — from the jump-off at Yumbing, just outside Mambajao on Camiguin's north-west coast. The crossing takes 10 to 15 minutes each way. The sandbar sits about 1.4 km offshore and cannot be reached on foot or by swimming.
 
 ### How much does it cost to go to White Island?
-Boat rental is commonly quoted at around ₱550 round trip for a small group (usually up to four to six people), plus an environmental fee of roughly ₱50 to ₱75 per person. Umbrellas can sometimes be rented on the sandbar. Fees change, so confirm current rates at the terminal in Yumbing.
+Boat rental is ₱550 round trip, a fixed price per boat for up to four people, whether two of you go or four, plus an environmental fee of ₱75 per person. Umbrellas can sometimes be rented on the sandbar. These prices were confirmed in December 2026.
 
 ### What is the best time to visit White Island?
 Sunrise — be on the water by 5:30 to 6:00 am. The light is best, the heat hasn't arrived, the sea is calmest and the day-tour boats haven't come yet. There is no shade at all on the sandbar, so a mid-morning or midday visit is genuinely uncomfortable.
@@ -218,7 +219,7 @@ Come for the views. Stay for the feeling. Welcome home.
           "name": "How much does it cost to go to White Island?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Boat rental is commonly quoted at around ₱550 round trip for a small group (usually up to four to six people), plus an environmental fee of roughly ₱50 to ₱75 per person. Umbrellas can sometimes be rented on the sandbar. Fees change, so confirm current rates at the terminal in Yumbing."
+            "text": "Boat rental is ₱550 round trip, a fixed price per boat for up to four people, whether two of you go or four, plus an environmental fee of ₱75 per person. Umbrellas can sometimes be rented on the sandbar. These prices were confirmed in December 2026."
           }
         },
         {

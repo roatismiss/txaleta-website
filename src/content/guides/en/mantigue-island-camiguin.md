@@ -14,6 +14,7 @@ keywords:
   - "Camiguin marine sanctuary"
   - "best snorkeling Camiguin"
 date: 2026-08-11
+updated: 2026-12-15
 author: "Txaleta de Camiguin"
 image: "/images/experiences/txaleta_private_boat.webp"
 imageAlt: "A private banca on the Bohol Sea off Camiguin, heading for Mantigue Island's marine sanctuary and the Cantaan giant clams"
@@ -27,15 +28,15 @@ But if you asked us where the island's *best water* is — the clearest, the ric
 
 Neither is hard. Both are cheap. And one of them has a rule that catches out almost every visitor who doesn't know about it in advance.
 
-*Written by the family at Txaleta de Camiguin. Last updated August 2026.*
+*Written by the family at Txaleta de Camiguin. Last updated December 2026.*
 
 ## The short answer
 
 **Mantigue Island** — a small forested islet off Mahinog on Camiguin's east coast, ringed by white sand, with a marine sanctuary and a sharp coral drop-off.
 
-- **Boat:** around **₱750 round trip** for up to about four people, from the Mahinog jump-off.
-- **Entrance:** around **₱75 per person**.
-- **Snorkelling in the marine sanctuary:** a further **₱75** or so.
+- **Boat:** **₱750 round trip**, a fixed price per boat for up to six people, from the Mahinog jump-off.
+- **Environmental fee:** **₱75 per person**.
+- **Snorkelling in the marine sanctuary:** a further **₱75**.
 - **The catch:** there is a **three-hour limit** on the island. Extensions are reportedly around ₱100 per hour.
 
 **Cantaan Giant Clam Sanctuary** — a community-run conservation site in Guinsiliban, on the island's southern tip.
@@ -50,7 +51,7 @@ All figures are indicative and change — confirm on arrival.
 
 This is the thing to know before anything else, because it reshapes your whole morning.
 
-**Mantigue caps your stay at about three hours.** It's a protected nature park with a small carrying capacity, and the limit is how they manage it. You can usually extend for a fee of around ₱100 an hour, but you shouldn't plan on it being unlimited.
+**Mantigue caps your stay at three hours.** It's a protected nature park with a small carrying capacity, and the limit is how they manage it. You can usually extend for a fee of around ₱100 an hour, but you shouldn't plan on it being unlimited.
 
 Three hours sounds generous until you subtract the crossing, the walk to the far side, getting your gear on, and the swim back. It isn't a full lazy beach day — it's a focused, excellent half-day.
 
@@ -118,10 +119,10 @@ Leave the drone at home unless you've checked — protected areas have their own
 ## Frequently asked questions
 
 ### How much does it cost to go to Mantigue Island?
-Roughly ₱750 for the boat round trip covering up to about four people, plus around ₱75 per person entrance, and a further ₱75 or so if you want to snorkel in the marine sanctuary. Fees change, so confirm at the jump-off in Mahinog.
+₱750 for the boat round trip, a fixed price for up to six people, plus a ₱75 environmental fee per person, and a further ₱75 if you want to snorkel in the marine sanctuary. These prices were confirmed in December 2026.
 
 ### How long can you stay on Mantigue Island?
-About three hours. It's a protected nature park with a managed carrying capacity, and the limit is enforced. Extensions are reportedly available at around ₱100 per hour, but plan your morning around three hours rather than assuming you can extend.
+Three hours, confirmed in December 2026. It's a protected nature park with a managed carrying capacity, and the limit is enforced. Extensions are reportedly available at around ₱100 per hour, but plan your morning around three hours rather than assuming you can extend.
 
 ### Where is the Mantigue Island jump-off?
 On the coast of Mahinog, on Camiguin's east side — roughly forty-five minutes to an hour by road from the north-west coast where most accommodation is. The crossing itself is short.
@@ -214,7 +215,7 @@ Come for the views. Stay for the feeling. Welcome home.
           "name": "How much does it cost to go to Mantigue Island?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Roughly ₱750 for the boat round trip covering up to about four people, plus around ₱75 per person entrance, and a further ₱75 or so to snorkel in the marine sanctuary. Fees change, so confirm at the jump-off in Mahinog."
+            "text": "₱750 for the boat round trip, a fixed price for up to six people, plus a ₱75 environmental fee per person, and a further ₱75 to snorkel in the marine sanctuary. These prices were confirmed in December 2026."
           }
         },
         {
@@ -222,7 +223,7 @@ Come for the views. Stay for the feeling. Welcome home.
           "name": "How long can you stay on Mantigue Island?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "About three hours. It is a protected nature park with a managed carrying capacity and the limit is enforced. Extensions are reportedly available at around ₱100 per hour, but plan your morning around three hours rather than assuming you can extend."
+            "text": "Three hours, confirmed in December 2026. It is a protected nature park with a managed carrying capacity and the limit is enforced. Extensions are reportedly available at around ₱100 per hour, but plan your morning around three hours rather than assuming you can extend."
           }
         },
         {

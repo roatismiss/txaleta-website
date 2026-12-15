@@ -52,12 +52,12 @@ Ranked by nothing, because ranking a sandbar against a four-kilometre strip is a
 | **White Beach** | Boracay, Aklan | Walk-out strip | Flight to Caticlan + boat + transfer; the easiest of the lot | The classic beach holiday, done properly |
 | **Nacpan** | El Nido, Palawan | Walk-out strip | Flight to El Nido or a long van from Puerto Princesa, then ~45 min out of town | Four kilometres of sand with a fraction of Boracay's density |
 | **Kalanggaman** | Palompon, Leyte | Sandbar | Advance registration, a boat, a capped daily quota | The most spectacular sandbar in the country |
-| **White Island** | Camiguin | Sandbar | ~₱550 per boat from Yumbing, 10 minutes, at sunrise | A sandbar you can do before breakfast |
+| **White Island** | Camiguin | Sandbar | ₱550 per boat from Yumbing, 10 minutes, at sunrise | A sandbar you can do before breakfast |
 | **Santa Fe** | Bantayan, Cebu | Walk-out strip | Bus and ferry from Cebu City; no airport | Shallow turquoise water and genuinely low prices |
 | **Sugar Beach** | Sipalay, Negros Occ. | Walk-out strip | A long haul from anywhere, then a short boat | Travellers who want the strip without the scene |
 | **Mahabang Buhangin** | Calaguas, Camarines Norte | Walk-out strip | Bus from Manila, then a crossing that can be rough | Camping on an almost-empty kilometre of white sand |
 | **Naked Island** | Siargao | Sandbar | Part of a standard island-hopping day | Exactly what the name says: sand, sea, sky, no shade |
-| **Mantigue** | Camiguin | Offshore island | ~₱550–800 per boat plus a small fee | A white beach with a coral wall ten metres offshore |
+| **Mantigue** | Camiguin | Offshore island | ₱750 per boat (up to 6 people) plus ₱75 per person | A white beach with a coral wall ten metres offshore |
 | **Manjuyod** | Bais, Negros Oriental | Sandbar | A boat timed entirely around low tide | Stilt houses on a bar that disappears twice a day |
 | **Cresta de Gallo** | Sibuyan, Romblon | Offshore island | A long, exposed boat ride, weather permitting | People for whom the difficulty is the appeal |
 | **Dahican** | Mati, Davao Oriental | Surf coast | Flight to Davao, then a few hours by road | Seven kilometres of sand, skimboarders and turtles |
@@ -92,7 +92,7 @@ If you want to see something here that you cannot see anywhere else, it is this.
 
 **Kalanggaman, off Palompon in Leyte**, is the one to see. A long curving spit at both ends of a tiny palm-covered island, with water so clear the boat appears to be floating in air. It is also the best-managed beach in this article: **visitor numbers are capped at a few hundred a day, you register in advance through the Palompon ecotourism office rather than just turning up, and the fees have been raised more than once specifically to pay for keeping it intact** — with a higher rate for foreign visitors, which is normal across the country. Check the current fee and quota directly with the municipality; it is exactly the sort of number a travel article should not be your source for.
 
-**White Island, here in Camiguin**, is the sandbar you can do before breakfast. Ten minutes by banca from Yumbing, around ₱550 for the boat, and the shape of it changes with the tide — some mornings a broad crescent, some a thin line. **Go at sunrise, not because of the light but because there is not one square metre of shade on it** and by nine the sand is punishing. The full practical version is in our [White Island guide](/guides/white-island-camiguin): the tide question, the environmental fee, and what to bring to a place with nothing on it.
+**White Island, here in Camiguin**, is the sandbar you can do before breakfast. Ten minutes by banca from Yumbing, ₱550 for the boat, and the shape of it changes with the tide — some mornings a broad crescent, some a thin line. **Go at sunrise, not because of the light but because there is not one square metre of shade on it** and by nine the sand is punishing. The full practical version is in our [White Island guide](/guides/white-island-camiguin): the tide question, the environmental fee, and what to bring to a place with nothing on it.
 
 **Naked Island in Siargao** is the same idea, smaller and barer, and usually comes as the first stop on a standard three-island day with Daku and Guyam.
 
@@ -179,7 +179,7 @@ No, and assuming so is the most common booking mistake in the country. Volcanic 
 Mostly not, and this is the most common misunderstanding about the island. Cloud 9 is a reef break reached by a boardwalk over coral — a surf and spectating spot rather than a swimming beach. The sandy swimming on Siargao happens on the island-hopping day out at Daku, Naked and Guyam islands.
 
 ### How much do boat trips to Philippine beaches cost?
-Boat fares are charged per boat rather than per person almost everywhere, which makes offshore beaches dramatically cheaper for a group of four than for a solo traveller. As a reference point, a round-trip banca to the White Island sandbar in Camiguin runs around ₱550 per boat, plus a small environmental fee per person. Expect comparable structures elsewhere, with island-hopping tours priced per head.
+Boat fares are charged per boat rather than per person almost everywhere, which makes offshore beaches dramatically cheaper for a group of four than for a solo traveller. As a reference point, a round-trip banca to the White Island sandbar in Camiguin costs ₱550 per boat, plus a ₱75 environmental fee per person. Expect comparable structures elsewhere, with island-hopping tours priced per head.
 
 ### When is the best time for a beach holiday in the Philippines?
 It depends which coast you are on, because two monsoons soak opposite sides of the country. Broadly, the Visayas and western coasts are driest from around March to May, the Pacific-facing east coast holds up during the months that soak everywhere else, and typhoon season runs from roughly June to December. For any trip involving a sandbar or an island-hopping day, keep one flexible day for sea conditions.
@@ -283,7 +283,7 @@ Come for the sandbar at sunrise. Stay for the rest of it. Welcome home.
         {
           "@type": "Question",
           "name": "How much do boat trips to Philippine beaches cost?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Boat fares are charged per boat rather than per person almost everywhere, which makes offshore beaches dramatically cheaper for a group of four than for a solo traveller. As a reference point, a round-trip banca to the White Island sandbar in Camiguin runs around 550 pesos per boat, plus a small environmental fee per person. Expect comparable structures elsewhere, with island-hopping tours priced per head." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Boat fares are charged per boat rather than per person almost everywhere, which makes offshore beaches dramatically cheaper for a group of four than for a solo traveller. As a reference point, a round-trip banca to the White Island sandbar in Camiguin costs 550 pesos per boat, plus a 75-peso environmental fee per person. Expect comparable structures elsewhere, with island-hopping tours priced per head." }
         },
         {
           "@type": "Question",
