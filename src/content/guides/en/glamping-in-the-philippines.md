@@ -1,5 +1,5 @@
 ---
-title: "Best Glamping in the Philippines: 10 Places Compared (2026)"
+title: "Best Glamping in the Philippines: 10 Places Compared (2027)"
 description: "The best glamping in the Philippines, compared on what matters at night: air-con, a private bathroom, dinner and the catch. Ten places, north to south."
 slug: glamping-in-the-philippines
 primaryKeyword: "best glamping in the Philippines"
@@ -22,7 +22,7 @@ image: "/images/rooms/glamping/glamping-private-area.webp"
 imageAlt: "A geodesic glamping dome with clear panels in late golden light among trees at Txaleta de Camiguin, Philippines"
 ---
 
-# Best Glamping in the Philippines: 10 Places Compared (2026)
+# Best Glamping in the Philippines: 10 Places Compared (2027)
 
 **One of the ten places on this list is ours.** It is number ten, because the list runs roughly from north to south and Camiguin is a long way south. We would rather you knew that in the first line than worked it out at the end.
 
@@ -275,7 +275,7 @@ Come for the sunrise, stay for dinner, and take a room for the second half of th
     {
       "@type": "BlogPosting",
       "@id": "https://www.txaletadecamiguin.com/guides/glamping-in-the-philippines#article",
-      "headline": "Best Glamping in the Philippines: 10 Places Compared (2026)",
+      "headline": "Best Glamping in the Philippines: 10 Places Compared (2027)",
       "description": "The best glamping in the Philippines, compared on what matters at night: air-con, a private bathroom, dinner and the catch. Ten places, north to south.",
       "url": "https://www.txaletadecamiguin.com/guides/glamping-in-the-philippines",
       "datePublished": "2026-12-14",

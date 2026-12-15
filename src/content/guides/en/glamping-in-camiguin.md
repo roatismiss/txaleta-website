@@ -1,5 +1,5 @@
 ---
-title: "Glamping in Camiguin: The Island's Most Unusual Places to Stay (2026)"
+title: "Glamping in Camiguin: The Island's Most Unusual Places to Stay (2027)"
 description: "Glamping in Camiguin, and the island's other unusual stays — what a night under canvas on a cliff is actually like, the heat, the rain, who should not book it, and the five other places you can sleep here that are not hotels."
 slug: glamping-in-camiguin
 primaryKeyword: "glamping in Camiguin"
@@ -20,7 +20,7 @@ image: "/images/rooms/glamping/glamping_private_terrace.webp"
 imageAlt: "A glamping dome tent with a private deck at the edge of a Camiguin cliff, above the Bohol Sea"
 ---
 
-# Glamping in Camiguin: The Island's Most Unusual Places to Stay (2026)
+# Glamping in Camiguin: The Island's Most Unusual Places to Stay (2027)
 
 **We run the glamping on this island, so take the enthusiasm with the appropriate amount of salt — and then read the section where we tell you who should not book it.** That section is longer than the one selling it, deliberately.
 
@@ -246,7 +246,7 @@ Bring repellent. Welcome home.
     {
       "@type": "BlogPosting",
       "@id": "https://www.txaletadecamiguin.com/guides/glamping-in-camiguin#article",
-      "headline": "Glamping in Camiguin: The Island's Most Unusual Places to Stay (2026)",
+      "headline": "Glamping in Camiguin: The Island's Most Unusual Places to Stay (2027)",
       "description": "Glamping in Camiguin, and the island's other unusual stays — what a night under canvas on a cliff is actually like, the heat, the rain, who should not book it, and the five other places you can sleep here that are not hotels.",
       "url": "https://www.txaletadecamiguin.com/guides/glamping-in-camiguin",
       "datePublished": "2026-11-02",

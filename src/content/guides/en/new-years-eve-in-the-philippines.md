@@ -1,5 +1,5 @@
 ---
-title: "New Year's Eve in the Philippines: What to Expect (2026)"
+title: "New Year's Eve in the Philippines: What to Expect (2027)"
 description: "New Year's Eve in the Philippines is loud, round and family-first: Media Noche, staying safe around the fireworks, where to spend it and what 1 January is like."
 slug: new-years-eve-in-the-philippines
 primaryKeyword: "New Year's Eve in the Philippines"
@@ -20,7 +20,7 @@ image: "/images/experiences/beach_toast_bottles.webp"
 imageAlt: "Two guests touch Txaleta bottles together in a toast on the White Island sandbar, the sea behind them"
 ---
 
-# New Year's Eve in the Philippines: What to Expect (2026)
+# New Year's Eve in the Philippines: What to Expect (2027)
 
 If you have spent New Year's Eve in Sydney, London or Madrid, you are expecting a public night: a square, a countdown on a big screen, a crowd of strangers. **In the Philippines, New Year's Eve is a private night held in public.** Every family is at its own table, at its own gate, with its own fireworks — and the whole country does it at the same minute. The result is the loudest hour of the Filipino year and one of the warmest, and almost nothing about it is organised for visitors.
 
@@ -212,7 +212,7 @@ Our kitchen is Filipino-Spanish every day of the year, and the sunrise from our 
     {
       "@type": "BlogPosting",
       "@id": "https://www.txaletadecamiguin.com/guides/new-years-eve-in-the-philippines#article",
-      "headline": "New Year's Eve in the Philippines: What to Expect (2026)",
+      "headline": "New Year's Eve in the Philippines: What to Expect (2027)",
       "description": "New Year's Eve in the Philippines is loud, round and family-first: Media Noche, staying safe around the fireworks, where to spend it and what 1 January is like.",
       "url": "https://www.txaletadecamiguin.com/guides/new-years-eve-in-the-philippines",
       "datePublished": "2026-12-01",

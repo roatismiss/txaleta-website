@@ -1,5 +1,5 @@
 ---
-title: "Spanish Influence on Filipino Food, Dish by Dish (2026)"
+title: "Spanish Influence on Filipino Food, Dish by Dish (2027)"
 description: "Spanish influence on Filipino food, dish by dish: Spanish names and what they became, the Mexican and Chinese hands in the pot, and why fiestas taste of Spain."
 slug: spanish-influence-on-filipino-food
 primaryKeyword: "Spanish influence on Filipino food"
@@ -20,7 +20,7 @@ image: "/images/dining/breakfest_txaleta.webp"
 imageAlt: "Two bowls of adobo over rice topped with halved eggs and toasted garlic, glasses of mango juice behind them on the terrace above the sea"
 ---
 
-# Spanish Influence on Filipino Food, Dish by Dish (2026)
+# Spanish Influence on Filipino Food, Dish by Dish (2027)
 
 The usual account of where Filipino food comes from is a neat stack of layers: Malay roots, Chinese traders, Spanish colonisers, American soldiers. It is not wrong, but it hides the most interesting thing about the Spanish layer, which is **where it sits in the week**.
 
@@ -204,7 +204,7 @@ The best way to understand a Filipino-Spanish table is to sit at one: paella tha
     {
       "@type": "BlogPosting",
       "@id": "https://www.txaletadecamiguin.com/guides/spanish-influence-on-filipino-food#article",
-      "headline": "Spanish Influence on Filipino Food, Dish by Dish (2026)",
+      "headline": "Spanish Influence on Filipino Food, Dish by Dish (2027)",
       "description": "Spanish influence on Filipino food, dish by dish: Spanish names and what they became, the Mexican and Chinese hands in the pot, and why fiestas taste of Spain.",
       "url": "https://www.txaletadecamiguin.com/guides/spanish-influence-on-filipino-food",
       "datePublished": "2026-12-01",

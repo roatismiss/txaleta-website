@@ -1,5 +1,5 @@
 ---
-title: "Camiguin's Volcanoes: How Many, and Which Is Active (2026)"
+title: "Camiguin's Volcanoes: How Many, and Which Is Active (2027)"
 description: "How many volcanoes does Camiguin have? Four, seven or a dozen, depending on who counts. Which one is active, what happened in 1951, and where to see them."
 slug: camiguin-volcanoes
 primaryKeyword: "Camiguin volcanoes"
@@ -20,7 +20,7 @@ image: "/images/experiences/txaleta_bottle_hibok.webp"
 imageAlt: "A Txaleta bottle held up in the shallows off White Island, the green peaks of Mt. Hibok-Hibok rising behind the water under a cap of cloud"
 ---
 
-# Camiguin's Volcanoes: How Many, and Which Is Active (2026)
+# Camiguin's Volcanoes: How Many, and Which Is Active (2027)
 
 Seventy-five years ago this week, on the morning of 4 December 1951, Mt. Hibok-Hibok sent glowing avalanches of hot rock and gas down its slopes above Mambajao. Nobody knows exactly how many people died. What is known is that about half the island left afterwards, and that the Philippines created its national volcano agency six months later because of that morning. In July 2026 the agency, PHIVOLCS, unveiled a marker at the Mambajao Municipal Hall to open the anniversary year.
 
@@ -236,7 +236,7 @@ Then come back to a cold pool and a view of the Bohol Sea from the [Premier Seav
     {
       "@type": "BlogPosting",
       "@id": "https://www.txaletadecamiguin.com/guides/camiguin-volcanoes#article",
-      "headline": "Camiguin's Volcanoes: How Many, and Which Is Active (2026)",
+      "headline": "Camiguin's Volcanoes: How Many, and Which Is Active (2027)",
       "description": "How many volcanoes does Camiguin have? Four, seven or a dozen, depending on who counts. Which one is active, what happened in 1951, and where to see them.",
       "url": "https://www.txaletadecamiguin.com/guides/camiguin-volcanoes",
       "datePublished": "2026-12-07",
