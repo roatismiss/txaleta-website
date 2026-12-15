@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { fetchDisplayRooms } from "@/lib/booking-api";
+import { featuredRoomOrder } from "@/lib/site";
 import { Reveal, Kicker } from "../reveal";
 import { RattanWeave, PalmCorner } from "../brand-texture";
 
@@ -11,7 +12,11 @@ import { localePath, type Locale } from "@/lib/i18n";
 export async function Accommodation({ lang = "en" }: { lang?: Locale }) {
   const t = homeSections[lang].accommodation;
   // Live Cloudbeds rooms (photos + rates), falling back to curated site.ts rooms.
-  const rooms = await fetchDisplayRooms();
+  // The homepage shows only the featured rooms (they sort first); the full list
+  // lives on /accommodation, linked below. Eight full-width rows made the page
+  // far longer than it needed to be.
+  const all = await fetchDisplayRooms();
+  const rooms = all.slice(0, featuredRoomOrder.length);
   return (
     <section id="accommodation" className="relative overflow-hidden bg-cream py-24 sm:py-32">
       <RattanWeave className="opacity-[0.10]" />
@@ -81,6 +86,20 @@ export async function Accommodation({ lang = "en" }: { lang?: Locale }) {
             </Reveal>
           ))}
         </div>
+
+        {all.length > rooms.length && (
+          <Reveal className="mt-20 text-center sm:mt-24">
+            <Link
+              href={localePath(lang, "/accommodation")}
+              className="group/all inline-flex items-center gap-3 border border-ink/20 px-8 py-4 text-ink transition-colors hover:border-brand hover:text-brand"
+            >
+              <span className="label text-[11px]">
+                {t.ctaAll} ({all.length})
+              </span>
+              <ArrowRight className="h-4 w-4 transition-transform group-hover/all:translate-x-1" strokeWidth={1.5} />
+            </Link>
+          </Reveal>
+        )}
       </div>
     </section>
   );

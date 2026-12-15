@@ -38,7 +38,7 @@ export const awards: Award[] = [
     awardedBy: "Municipality of Mambajao",
     date: "2026-12-12",
     subject: "resort",
-    image: "/images/awards/garbo-sa-mambajao-best-mabuhay-accommodation-plaque.webp",
+    image: "/images/awards/garbo-sa-mambajao-best-mabuhay-accommodation-plaque-front.webp",
     imageAlt:
       "The Garbo sa Mambajao Excellence Award plaque naming Txaleta de Camiguin Best Mabuhay Accommodation, dated 12 December 2026",
     guideKey: "award-winning-resort-in-camiguin",

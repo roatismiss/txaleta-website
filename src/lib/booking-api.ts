@@ -157,6 +157,20 @@ function kickerFor(name: string): string {
   return roomKickerFallback;
 }
 
+/** Cloudbeds sends room text with HTML entities left in ("&#x20b1;1,150",
+ *  "d&#xe9;cor", "&amp;"), which React would print literally. Decode the
+ *  numeric forms and the few named ones it uses; `&amp;` goes last so
+ *  "&amp;#x20b1;" also comes out as "₱". */
+const NAMED: Record<string, string> = { quot: '"', apos: "'", lt: "<", gt: ">", nbsp: "\u00a0" };
+function decodeEntities(s: string): string {
+  const once = (x: string) =>
+    x
+      .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+      .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+      .replace(/&(quot|apos|lt|gt|nbsp);/g, (_, n: string) => NAMED[n]);
+  return once(once(s).replace(/&amp;/g, "&"));
+}
+
 /** Max guests for a live room: the site.ts override if there is one, else Cloudbeds. */
 function occupancyFor(name: string, live: number): number {
   const target = normName(name);
@@ -186,12 +200,12 @@ export async function fetchDisplayRooms(): Promise<DisplayRoom[]> {
     // the Cloudbeds booking engine at /book. The kicker is a non-price label.
     const mapped: DisplayRoom[] = types.map((t) => ({
       slug: slugify(t.name),
-      name: t.name,
+      name: decodeEntities(t.name),
       kicker: kickerFor(t.name),
       description:
-        t.description ||
+        decodeEntities(t.description ?? "") ||
         "A comfortable room at Txaleta de Camiguin, moments from the Bohol Sea.",
-      amenities: t.amenities ?? [],
+      amenities: (t.amenities ?? []).map(decodeEntities),
       images: t.images,
       cover: t.images[0],
       maxOccupancy: occupancyFor(t.name, t.max_occupancy),

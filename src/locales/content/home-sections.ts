@@ -9,7 +9,7 @@ import type { Locale } from "@/lib/i18n";
 import type { Award } from "@/lib/awards";
 
 export type SectionsDict = {
-  accommodation: { kicker: string; title: string; intro: string; cta: string };
+  accommodation: { kicker: string; title: string; intro: string; cta: string; ctaAll: string };
   dining: { kicker: string; heading: string; body: string; cta: string };
   experiences: { kicker: string; title: string; intro: string; cta: string };
   watersports: {
@@ -46,6 +46,7 @@ const en: SectionsDict = {
     intro:
       "Twenty-four rooms sit between the volcano and the sea, close enough to hear both, and no two open onto the same view. Some face the Bohol Sea, others the garden or the cliff's edge. Choose the one that matches how you want to meet the morning.",
     cta: "Check Availability",
+    ctaAll: "See all rooms",
   },
   dining: {
     kicker: "Filipino Heart, Spanish Soul",
@@ -131,6 +132,7 @@ const fr: SectionsDict = {
     intro:
       "Vingt-quatre chambres entre le volcan et la mer, assez proches pour entendre les deux — et aucune n'ouvre sur la même vue. Certaines regardent la mer de Bohol, d'autres le jardin ou le bord de la falaise. Choisissez celle qui ressemble à votre façon d'accueillir le matin.",
     cta: "Voir les disponibilités",
+    ctaAll: "Voir toutes les chambres",
   },
   dining: {
     kicker: "Cœur philippin, âme espagnole",
@@ -216,6 +218,7 @@ const de: SectionsDict = {
     intro:
       "Vierundzwanzig Zimmer liegen zwischen Vulkan und Meer, nah genug, um beide zu hören — und keines öffnet sich auf denselben Blick. Manche schauen auf die Bohol-See, andere in den Garten oder an die Klippenkante. Wählen Sie das Zimmer, das zu Ihrem Morgen passt.",
     cta: "Verfügbarkeit prüfen",
+    ctaAll: "Alle Zimmer ansehen",
   },
   dining: {
     kicker: "Philippinisches Herz, spanische Seele",
@@ -301,6 +304,7 @@ const ja: SectionsDict = {
     intro:
       "火山と海のあいだに佇む24の客室。どちらの気配も届く近さで、同じ景色を望む部屋はふたつとありません。ボホール海を望む部屋、庭や崖の縁に面した部屋。朝の迎え方に合わせて、お選びください。",
     cta: "空室を確認する",
+    ctaAll: "すべての客室を見る",
   },
   dining: {
     kicker: "フィリピンの心、スペインの魂",
@@ -386,6 +390,7 @@ const ko: SectionsDict = {
     intro:
       "화산과 바다 사이, 두 소리가 모두 들리는 곳에 스물네 개의 객실이 있습니다. 같은 풍경을 마주한 방은 하나도 없습니다. 보홀 바다를 향한 방, 정원이나 절벽 끝을 향한 방. 아침을 맞이하고 싶은 방식대로 고르세요.",
     cta: "예약 가능 여부 확인",
+    ctaAll: "모든 객실 보기",
   },
   dining: {
     kicker: "필리핀의 마음, 스페인의 영혼",
@@ -471,6 +476,7 @@ const zh: SectionsDict = {
     intro:
       "二十四间客房坐落在火山与大海之间，近得能同时听见两者的声音——而且没有两间面向同样的风景。有的面朝保和海，有的面向花园或悬崖边缘。选一间与你迎接清晨的方式最相配的。",
     cta: "查询空房",
+    ctaAll: "查看全部客房",
   },
   dining: {
     kicker: "菲律宾之心，西班牙之魂",

@@ -5,7 +5,6 @@ import { Accommodation } from "@/components/sections/accommodation";
 import { Dining } from "@/components/sections/dining";
 import { Experiences } from "@/components/sections/experiences";
 import { Watersports } from "@/components/sections/watersports";
-import { Seamless } from "@/components/sections/seamless";
 import { Gallery } from "@/components/sections/gallery";
 import { Testimonials } from "@/components/sections/testimonials";
 import { Awards } from "@/components/sections/awards";
@@ -48,7 +47,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       <Dining lang={locale} />
       <Experiences lang={locale} />
       <Watersports lang={locale} />
-      <Seamless lang={locale} />
       <Gallery lang={locale} />
       <Testimonials lang={locale} />
       <Awards lang={locale} />
